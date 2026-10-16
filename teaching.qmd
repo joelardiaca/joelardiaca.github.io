@@ -1,0 +1,7 @@
+---
+title: "Teaching"
+---
+
+## Course Materials
+
+- Curs [«Introducció a l'estadística amb R»](https://joelardiaca.github.io/estadistica-r-eapc-2026/) a l'Escola d'Administració Pública de Catalunya (octubre – novembre de 2026).
