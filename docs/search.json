@@ -4,14 +4,35 @@
     "href": "teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "Curs «Introducció a l’estadística amb R» a l’Escola d’Administració Pública de Catalunya (octubre – novembre de 2026)."
+    "text": "Advanced Statistical Modeling 2026–27\nUniversitat Politècnica de Catalunya (UPC)\nMA in Data Science"
   },
   {
-    "objectID": "teaching.html#course-materials",
-    "href": "teaching.html#course-materials",
+    "objectID": "teaching.html#graduate",
+    "href": "teaching.html#graduate",
     "title": "Teaching",
     "section": "",
-    "text": "Curs «Introducció a l’estadística amb R» a l’Escola d’Administració Pública de Catalunya (octubre – novembre de 2026)."
+    "text": "Advanced Statistical Modeling 2026–27\nUniversitat Politècnica de Catalunya (UPC)\nMA in Data Science"
+  },
+  {
+    "objectID": "teaching.html#undergraduate",
+    "href": "teaching.html#undergraduate",
+    "title": "Teaching",
+    "section": "Undergraduate",
+    "text": "Undergraduate\n\nBayesian Modeling 2026–27\nUniversitat Politècnica de Catalunya (UPC)\nBA in Statistics\n\n\nAnalysis and Visualization of Quantitative Data 2025–26\nUniversitat Oberta de Catalunya (UOC)\nBA in International Relations, Sociology and Political Science · Teaching assistant, with Sergi Ferrer"
+  },
+  {
+    "objectID": "teaching.html#short-courses-and-lectures",
+    "href": "teaching.html#short-courses-and-lectures",
+    "title": "Teaching",
+    "section": "Short Courses and Lectures",
+    "text": "Short Courses and Lectures\n\nBasic Statistics with R (16h) 2026\nEscola d’Administració Pública de Catalunya (EAPC)\nCourse for public servants · «Introducció a l’estadística amb R», in Catalan\nMaterials →\n\n\nIntroduction to Statistics with Jamovi (16h) 2025\nEscola d’Administració Pública de Catalunya (EAPC)\nCourse for public servants\n\n\nImproving Workflow and Data Management with R (4h) 2023–24, 2024–25\nUniversitat de Barcelona (UB)\nPostgraduate course on Data Analysis for Political Analysis and Public Management"
+  },
+  {
+    "objectID": "teaching.html#course-material-development",
+    "href": "teaching.html#course-material-development",
+    "title": "Teaching",
+    "section": "Course Material Development",
+    "text": "Course Material Development\n\nPractical Exercises on Electoral Analysis Using R 2024\nUniversitat Autònoma de Barcelona (UAB)"
   },
   {
     "objectID": "publications/targeting_framing_recruitment.html",
@@ -88,7 +109,7 @@
     "href": "index.html",
     "title": "Joel Ardiaca",
     "section": "",
-    "text": "PhD student in Political Science\nData Analyst at Centre d’Estudis d’Opinió"
+    "text": "PhD student in Political Science\nStatistician at Centre d’Estudis d’Opinió\n\n  \n  \n  \n  \n  \n  \n\n\nI am a PhD candidate in Political Science at the Universitat de Barcelona, where I write my thesis on survey nonresponse under the supervision of Jordi Muñoz and Xavier Fernández-i-Marín. I also work as a statistician at the Centre d’Estudis d’Opinió, designing the recruitment of probability-based panels, developing adaptive survey designs and weighting survey data. I maintain the CEOdata R package."
   },
   {
     "objectID": "blog.html",

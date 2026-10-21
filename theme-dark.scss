@@ -1,0 +1,9 @@
+/*-- scss:defaults --*/
+// Lighter bordeaux for links and buttons so they stay readable on a dark background
+$link-color: #e8909f;
+
+/*-- scss:rules --*/
+.btn-outline-primary {
+  --bs-btn-color: #e8909f;
+  --bs-btn-border-color: #e8909f;
+}

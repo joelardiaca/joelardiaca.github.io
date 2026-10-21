@@ -8,32 +8,38 @@ about:
 
 *PhD student in Political Science*
 
-*Data Analyst at Centre d'Estudis d'Opinió*
+*Statistician at Centre d'Estudis d'Opinió*
 
-<div style="margin-top: 15px; display: flex; gap: 20px; align-items: center; justify-content: center">
+<div class="social-links">
 
 <a href="https://github.com/joelardiaca" target="_blank" rel="noopener noreferrer">
-  <img src="images/github_logo.svg" alt="GitHub" style="height: 22px;">
+  <img src="images/github_logo.svg" alt="GitHub" class="icon-mono">
 </a>
 
 <a href="https://bsky.app/profile/joelardiaca.bsky.social" target="_blank" rel="noopener noreferrer">
-  <img src="images/bluesky.svg" alt="Bluesky" style="height: 22px;">
+  <img src="images/bluesky.svg" alt="Bluesky">
 </a>
 
 <a href="https://www.linkedin.com/in/joel-ardiaca-arnau-516791174/" target="_blank" rel="noopener noreferrer">
-  <img src="images/linkedin_logo.svg" alt="LinkedIn" style="height: 22px;">
+  <img src="images/linkedin_logo.svg" alt="LinkedIn">
 </a>
 
 <a href="mailto:joel.ardiaca.1999@gmail.com">
-  <img src="images/email.svg" alt="Email" style="height: 22px;">
+  <img src="images/email.svg" alt="Email" class="icon-mono">
 </a>
 
 <a href="https://orcid.org/0009-0004-4937-8941" target="_blank" rel="noopener noreferrer">
-  <img src="images/ORCID-iD_icon.svg" alt="ORCID" style="height: 22px;">
+  <img src="images/ORCID-iD_icon.svg" alt="ORCID">
 </a>
 
 <a href="https://scholar.google.com/citations?user=GXeei6sAAAAJ&hl=ca" target="_blank" rel="noopener noreferrer">
-  <img src="images/google_scholar.svg" alt="Google Scholar" style="height: 22px;">
+  <img src="images/google_scholar.svg" alt="Google Scholar">
 </a>
 
 </div>
+
+::: {.home-bio}
+
+I am a PhD candidate in Political Science at the Universitat de Barcelona, where I write my thesis on survey nonresponse under the supervision of Jordi Muñoz and Xavier Fernández-i-Marín. I also work as a statistician at the Centre d'Estudis d'Opinió, designing the recruitment of probability-based panels, developing adaptive survey designs and weighting survey data. I maintain the [CEOdata](https://cran.r-project.org/package=CEOdata) R package.
+
+:::

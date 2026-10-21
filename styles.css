@@ -1,1 +1,71 @@
 /* css styles */
+
+/* Home: social icons */
+.social-links {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-links img {
+  height: 22px;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.social-links a:hover img {
+  transform: translateY(-2px);
+  opacity: 0.8;
+}
+
+/* Black/grey icons need inverting on the dark theme */
+body.quarto-dark .icon-mono {
+  filter: invert(1);
+}
+
+/* Home: bio below the jolla header */
+.home-bio {
+  max-width: 800px;
+  margin: 2rem auto 0;
+}
+
+/* Teaching: course cards */
+.course-card {
+  border: 1px solid var(--bs-border-color);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.course-card p {
+  margin-bottom: 0.25rem;
+}
+
+.course-card p:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.course-title {
+  font-weight: 600;
+}
+
+.course-period,
+.course-meta {
+  color: var(--bs-secondary-color);
+}
+
+.course-period {
+  white-space: nowrap;
+}
+
+.course-meta {
+  font-style: italic;
+}
+
+.course-card .btn {
+  margin-top: 0.5rem;
+}

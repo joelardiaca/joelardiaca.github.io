@@ -24,9 +24,21 @@ website:
         text: Blog
       - href: cv.qmd
         text: CV
+    right:
+      - icon: github
+        href: https://github.com/joelardiaca
+        aria-label: GitHub
+      - icon: bluesky
+        href: https://bsky.app/profile/joelardiaca.bsky.social
+        aria-label: Bluesky
+      - icon: envelope
+        href: mailto:joel.ardiaca.1999@gmail.com
+        aria-label: Email
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: [cosmo, theme.scss]
+      dark: [darkly, theme.scss, theme-dark.scss]
     css: styles.css
     include-in-header: analytics.html

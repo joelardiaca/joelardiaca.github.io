@@ -2,6 +2,66 @@
 title: "Teaching"
 ---
 
-## Course Materials
+## Graduate
 
-- Curs [«Introducció a l'estadística amb R»](https://joelardiaca.github.io/estadistica-r-eapc-2026/) a l'Escola d'Administració Pública de Catalunya (octubre – novembre de 2026).
+::: {.course-card}
+[Advanced Statistical Modeling]{.course-title} [2026–27]{.course-period}
+
+Universitat Politècnica de Catalunya (UPC)
+
+[MA in Data Science]{.course-meta}
+:::
+
+## Undergraduate
+
+::: {.course-card}
+[Bayesian Modeling]{.course-title} [2026–27]{.course-period}
+
+Universitat Politècnica de Catalunya (UPC)
+
+[BA in Statistics]{.course-meta}
+:::
+
+::: {.course-card}
+[Analysis and Visualization of Quantitative Data]{.course-title} [2025–26]{.course-period}
+
+Universitat Oberta de Catalunya (UOC)
+
+[BA in International Relations, Sociology and Political Science · Teaching assistant, with Sergi Ferrer]{.course-meta}
+:::
+
+## Short Courses and Lectures
+
+::: {.course-card}
+[Basic Statistics with R (16h)]{.course-title} [2026]{.course-period}
+
+Escola d'Administració Pública de Catalunya (EAPC)
+
+[Course for public servants · «Introducció a l'estadística amb R», in Catalan]{.course-meta}
+
+[Materials →](https://joelardiaca.github.io/estadistica-r-eapc-2026/){.btn .btn-sm .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+:::
+
+::: {.course-card}
+[Introduction to Statistics with Jamovi (16h)]{.course-title} [2025]{.course-period}
+
+Escola d'Administració Pública de Catalunya (EAPC)
+
+[Course for public servants]{.course-meta}
+:::
+
+::: {.course-card}
+[Improving Workflow and Data Management with R (4h)]{.course-title} [2023–24, 2024–25]{.course-period}
+
+Universitat de Barcelona (UB)
+
+[Postgraduate course on Data Analysis for Political Analysis and Public Management]{.course-meta}
+:::
+
+## Course Material Development
+
+::: {.course-card}
+[Practical Exercises on Electoral Analysis Using R]{.course-title} [2024]{.course-period}
+
+Universitat Autònoma de Barcelona (UAB)
+:::
