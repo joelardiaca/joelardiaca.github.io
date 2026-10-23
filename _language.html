@@ -1,0 +1,36 @@
+<!-- EN / CA toggle in the navbar, and Catalan navbar on pages under /ca/.
+     Every English page at /<path> has its Catalan version at /ca/<path>. -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const inCa = path => /^\/ca(\/|$)/.test(path);
+  const here = location.pathname;
+  const isCa = inCa(here);
+
+  const toggle = [...document.querySelectorAll("#quarto-header a.nav-link")]
+    .find(a => a.textContent.trim() === "EN / CA");
+  if (toggle) {
+    toggle.href = isCa ? (here.replace(/^\/ca/, "") || "/") : "/ca" + here;
+    toggle.setAttribute("aria-label", isCa ? "English" : "Català");
+    toggle.querySelector(".menu-text").innerHTML = isCa
+      ? '<span class="lang-other">EN</span> / <strong>CA</strong>'
+      : '<strong>EN</strong> / <span class="lang-other">CA</span>';
+  }
+  if (!isCa) return;
+
+  const labels = { Home: "Inici", Research: "Recerca", Teaching: "Docència" };
+  document.querySelectorAll("#quarto-header a.navbar-brand, #quarto-header a.nav-link").forEach(a => {
+    if (a === toggle) return;
+    const url = new URL(a.href, location.href);
+    if (url.origin === location.origin && !inCa(url.pathname)) {
+      a.href = "/ca" + url.pathname;
+    }
+    const text = a.querySelector(".menu-text");
+    if (text && labels[text.textContent.trim()]) {
+      text.textContent = labels[text.textContent.trim()];
+    }
+  });
+  document.querySelectorAll(".nav-footer em").forEach(em => {
+    em.innerHTML = em.innerHTML.replace("Built with", "Fet amb");
+  });
+});
+</script>

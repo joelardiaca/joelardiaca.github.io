@@ -1,10 +1,10 @@
 ---
 title: "Research"
+description: "Research by Joel Ardiaca on survey methodology, nonresponse, panel recruitment and public opinion: publications and work in progress."
 listing:
   - id: pubs-peer-reviewed
     contents: &pubs
-      - publications/*.qmd
-      - publications/no-page.yml
+      - publications/publications.yml
     include:
       pub-section: peer-reviewed
     sort: pub-order
@@ -30,7 +30,7 @@ listing:
       numbered: true
 ---
 
-<!-- Citations live in each publications/*.qmd front matter (or publications/no-page.yml). -->
+<!-- Items live in publications/publications.yml. -->
 
 ## Peer-Reviewed
 
@@ -45,4 +45,14 @@ listing:
 ## Other Publications
 
 ::: {#pubs-other}
+:::
+
+## Software
+
+::: {.course-card}
+[CEOdata]{.course-title} [R package]{.course-period}
+
+Easy and convenient access to the survey microdata of the Centre d'Estudis d'Opinió (CEO), the Catalan public opinion institute. I am the maintainer.
+
+[CRAN](https://cran.r-project.org/package=CEOdata){.btn .btn-sm .btn-outline-primary target="_blank" rel="noopener noreferrer"}
 :::

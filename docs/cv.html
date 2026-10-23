@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Curriculum vitae of Joel Ardiaca, statistician and PhD candidate in Political Science (survey methodology, nonresponse, public opinion).">
 
 <title>CV – Joel Ardiaca</title>
 <style>
@@ -80,17 +81,58 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <!-- GoatCounter visitor statistics: https://joelardiaca.goatcounter.com -->
 <script data-goatcounter="https://joelardiaca.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<!-- Google Search Console: paste the verification code and uncomment -->
+<!-- <meta name="google-site-verification" content="PASTE_CODE_HERE"> -->
+<!-- EN / CA toggle in the navbar, and Catalan navbar on pages under /ca/.
+     Every English page at /<path> has its Catalan version at /ca/<path>. -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const inCa = path => /^\/ca(\/|$)/.test(path);
+  const here = location.pathname;
+  const isCa = inCa(here);
+
+  const toggle = [...document.querySelectorAll("#quarto-header a.nav-link")]
+    .find(a => a.textContent.trim() === "EN / CA");
+  if (toggle) {
+    toggle.href = isCa ? (here.replace(/^\/ca/, "") || "/") : "/ca" + here;
+    toggle.setAttribute("aria-label", isCa ? "English" : "Català");
+    toggle.querySelector(".menu-text").innerHTML = isCa
+      ? '<span class="lang-other">EN</span> / <strong>CA</strong>'
+      : '<strong>EN</strong> / <span class="lang-other">CA</span>';
+  }
+  if (!isCa) return;
+
+  const labels = { Home: "Inici", Research: "Recerca", Teaching: "Docència" };
+  document.querySelectorAll("#quarto-header a.navbar-brand, #quarto-header a.nav-link").forEach(a => {
+    if (a === toggle) return;
+    const url = new URL(a.href, location.href);
+    if (url.origin === location.origin && !inCa(url.pathname)) {
+      a.href = "/ca" + url.pathname;
+    }
+    const text = a.querySelector(".menu-text");
+    if (text && labels[text.textContent.trim()]) {
+      text.textContent = labels[text.textContent.trim()];
+    }
+  });
+  document.querySelectorAll(".nav-footer em").forEach(em => {
+    em.innerHTML = em.innerHTML.replace("Built with", "Fet amb");
+  });
+});
+</script>
+<link rel="alternate" hreflang="en" href="https://joelardiaca.github.io/cv.html">
+<link rel="alternate" hreflang="ca" href="https://joelardiaca.github.io/ca/cv.html">
+<link rel="alternate" hreflang="x-default" href="https://joelardiaca.github.io/cv.html">
 
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="CV – Joel Ardiaca">
-<meta property="og:description" content="Personal website of Joel Ardiaca: research on survey methodology, nonresponse, and public opinion.">
+<meta property="og:description" content="Curriculum vitae of Joel Ardiaca, statistician and PhD candidate in Political Science (survey methodology, nonresponse, public opinion).">
 <meta property="og:image" content="https://joelardiaca.github.io/images/Foto_corporativa_rodona.png">
 <meta property="og:site_name" content="Joel Ardiaca">
 <meta property="og:image:height" content="932">
 <meta property="og:image:width" content="932">
 <meta name="twitter:title" content="CV – Joel Ardiaca">
-<meta name="twitter:description" content="Personal website of Joel Ardiaca: research on survey methodology, nonresponse, and public opinion.">
+<meta name="twitter:description" content="Curriculum vitae of Joel Ardiaca, statistician and PhD candidate in Political Science (survey methodology, nonresponse, public opinion).">
 <meta name="twitter:image" content="https://joelardiaca.github.io/images/Foto_corporativa_rodona.png">
 <meta name="twitter:image-height" content="932">
 <meta name="twitter:image-width" content="932">
@@ -313,6 +355,10 @@ ul.task-list li input[type="checkbox"] {
 </i> 
 <span class="menu-text"></span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./ca/index.html"> 
+<span class="menu-text">EN / CA</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -335,6 +381,11 @@ ul.task-list li input[type="checkbox"] {
 <h1 class="title">CV</h1>
 </div>
 
+<div>
+  <div class="description">
+    Curriculum vitae of Joel Ardiaca, statistician and PhD candidate in Political Science (survey methodology, nonresponse, public opinion).
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -349,13 +400,6 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<style>
-.cv-embed {
-  width: 100%;
-  height: 900px;
-  border: 1px solid #ddd;
-}
-</style>
 <p>
 <a href="files/CV_Joel_Ardiaca.pdf" target="_blank" rel="noopener noreferrer">Open CV in PDF</a>
 </p>

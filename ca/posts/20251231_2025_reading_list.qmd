@@ -1,0 +1,44 @@
+---
+title: "Què vaig llegir el 2025"
+date: 2025-12-31
+description: "Un any combinant lectures acadèmiques amb no-ficció i algunes novel·les memorables."
+categories: [llibres]
+---
+
+El 2025 vaig intentar combinar lectures relacionades amb la recerca amb no-ficció més general i una mica de ficció (sobretot per desconnectar una mica). *Adaptive Survey Design* va ser especialment rellevant per a la meva tesi doctoral, mentre que les lectures de no-ficció es van acabar centrant força en la desigualtat social i els efectes de les noves tecnologies en la societat. Vaig gaudir especialment dels llibres de Patrick Radden Keefe (de nou, després de *Say Nothing*) i de Jonathan Haidt (que m'ha fet canviar el punt de vista sobre les xarxes socials). També vaig descobrir llibres d'Ingrid Robeyns i de George Monbiot i Peter Hutchison en una llibreria molt bonica de Bristol.
+
+També vaig llegir diverses novel·les. *Cien años de soledad* de Gabriel García Márquez i *La conjura contra América* de Philip Roth en van ser probablement les més destacades.
+
+---
+
+## 📚 Llibres
+
+- *Una família americana* — J. D. Vance  
+- ⭐ *Cien años de soledad* — Gabriel García Márquez  
+- *Cómo escribir y publicar una tesis doctoral* — Jaime Rivera Camino  
+- *Esclavos del algoritmo* — Laura G. De Rivera  
+- *La idea d'Europa* — George Steiner  
+- *Una breu història de la igualtat* — Thomas Piketty  
+- *Paradojas* — Gareth Southwell  
+- *Autocracia S.A.* — Anne Applebaum  
+- ⭐ *The invisible doctrine. The secret history of neoliberalism* — George Monbiot & Peter Hutchison  
+- *Yo vengo del sur. El legado de una vida política* — Pepe Mujica  
+- ⭐ *Limitarianism. The case against extreme wealth* — Ingrid Robeyns  
+- *Trabajar: un amor no correspondido* — Sarah Jaffe  
+- *El càstig* — Guillem Sala  
+- ⭐ *Adaptive Survey Design* — Barry Schouten, Andy Peytchev & James Wagner  
+- *Cómo mienten los mapas* — Mark Monmonier  
+- ⭐ *L'imperi del dolor. La història secreta de la dinastia Sackler* — Patrick Radden Keefe  
+- *Digitalización Democrática* — Simona Levi  
+- *Hijos de la medianoche* — Salman Rushdie  
+- *Filosofia per a exploradors polars* — Erling Kagge  
+- *La utilidad de lo inútil* — Nuccio Ordine  
+- ⭐ *La conjura contra América* — Philip Roth  
+- *Deep Work* — Cal Newport  
+- *Moral Ambition* — Rutger Bregman  
+- ⭐ *La generación ansiosa* — Jonathan Haidt  
+- *Slow Productivity* — Cal Newport  
+- *Calling Bullshit* — Carl T. Bergstrom & Jevin D. West  
+- *¡Reconquista tu tiempo!* — Jenny Odell  
+
+---

@@ -4,126 +4,91 @@
     "href": "teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "Advanced Statistical Modeling 2026–27\nUniversitat Politècnica de Catalunya (UPC)\nMA in Data Science"
+    "text": "Advanced Statistical Modelling 2026–27\nUniversitat Politècnica de Catalunya (UPC)\nMA in Data Science\nCo-instructor · Bayesian half of the course\nDetails → Syllabus (PDF)"
   },
   {
     "objectID": "teaching.html#graduate",
     "href": "teaching.html#graduate",
     "title": "Teaching",
     "section": "",
-    "text": "Advanced Statistical Modeling 2026–27\nUniversitat Politècnica de Catalunya (UPC)\nMA in Data Science"
+    "text": "Advanced Statistical Modelling 2026–27\nUniversitat Politècnica de Catalunya (UPC)\nMA in Data Science\nCo-instructor · Bayesian half of the course\nDetails → Syllabus (PDF)"
   },
   {
     "objectID": "teaching.html#undergraduate",
     "href": "teaching.html#undergraduate",
     "title": "Teaching",
     "section": "Undergraduate",
-    "text": "Undergraduate\n\nBayesian Modeling 2026–27\nUniversitat Politècnica de Catalunya (UPC)\nBA in Statistics\n\n\nAnalysis and Visualization of Quantitative Data 2025–26\nUniversitat Oberta de Catalunya (UOC)\nBA in International Relations, Sociology and Political Science · Teaching assistant, with Sergi Ferrer"
+    "text": "Undergraduate\n\nBayesian Methods 2026–27\nUniversitat de Barcelona – Universitat Politècnica de Catalunya (UB–UPC)\nBA in Statistics (interuniversity)\nPractical sessions\nDetails → Syllabus (PDF)\n\n\nAnalysis and Visualization of Quantitative Data 2025–26\nUniversitat Oberta de Catalunya (UOC)\nBA in International Relations, Sociology and Political Science\nTeaching assistant, with Sergi Ferrer\nDetails → Syllabus (PDF)"
   },
   {
     "objectID": "teaching.html#short-courses-and-lectures",
     "href": "teaching.html#short-courses-and-lectures",
     "title": "Teaching",
     "section": "Short Courses and Lectures",
-    "text": "Short Courses and Lectures\n\nBasic Statistics with R (16h) 2026\nEscola d’Administració Pública de Catalunya (EAPC)\nCourse for public servants · «Introducció a l’estadística amb R», in Catalan\nMaterials →\n\n\nIntroduction to Statistics with Jamovi (16h) 2025\nEscola d’Administració Pública de Catalunya (EAPC)\nCourse for public servants\n\n\nImproving Workflow and Data Management with R (4h) 2023–24, 2024–25\nUniversitat de Barcelona (UB)\nPostgraduate course on Data Analysis for Political Analysis and Public Management"
+    "text": "Short Courses and Lectures\n\nBasic Statistics with R 2026\nEscola d’Administració Pública de Catalunya (EAPC)\nCourse for public servants · «Introducció a l’estadística amb R», in Catalan\nInstructor · 16-hour course\nMaterials →\n\n\nIntroduction to Statistics with Jamovi 2025\nEscola d’Administració Pública de Catalunya (EAPC)\nCourse for public servants\nInstructor · 16-hour course\n\n\nImproving Workflow and Data Management with R 2023–24, 2024–25\nUniversitat de Barcelona (UB)\nPostgraduate course on Data Analysis for Political Analysis and Public Management\nInstructor · 4-hour session"
   },
   {
     "objectID": "teaching.html#course-material-development",
     "href": "teaching.html#course-material-development",
     "title": "Teaching",
     "section": "Course Material Development",
-    "text": "Course Material Development\n\nPractical Exercises on Electoral Analysis Using R 2024\nUniversitat Autònoma de Barcelona (UAB)"
+    "text": "Course Material Development\n\nPractical Exercises on Electoral Analysis Using R 2024\nUniversitat Autònoma de Barcelona (UAB)\nAuthor of the course materials"
   },
   {
-    "objectID": "publications/targeting_framing_recruitment.html",
-    "href": "publications/targeting_framing_recruitment.html",
-    "title": "The Effect of Targeting and Framing on Panel Recruitment: A Comparison Across Three Countries and Four Panels",
+    "objectID": "teaching/bayesian-methods.html",
+    "href": "teaching/bayesian-methods.html",
+    "title": "Bayesian Methods",
     "section": "",
-    "text": "Backström, K., Lundmark, S., Vento, I., Tormos, R., Cassel, F., Sirén, R., Backström, J., Ardiaca, J., Strandberg, K., Muñoz, J., Grönlund, K. (forthcoming). The Effect of Targeting and Framing on Panel Recruitment: A Comparison Across Three Countries and Four Panels. Accepted for publication at Field Methods."
+    "text": "Practical sessions"
   },
   {
-    "objectID": "publications/targeting_framing_recruitment.html#citation",
-    "href": "publications/targeting_framing_recruitment.html#citation",
-    "title": "The Effect of Targeting and Framing on Panel Recruitment: A Comparison Across Three Countries and Four Panels",
+    "objectID": "teaching/bayesian-methods.html#my-role",
+    "href": "teaching/bayesian-methods.html#my-role",
+    "title": "Bayesian Methods",
+    "section": "My role",
+    "text": "My role\nI teach the practical sessions: computer labs in which students work through case studies and fit the models from the theory classes in R and JAGS. In 2026–27 the course is coordinated by Ignasi Puig."
+  },
+  {
+    "objectID": "teaching/bayesian-methods.html#about-the-course",
+    "href": "teaching/bayesian-methods.html#about-the-course",
+    "title": "Bayesian Methods",
+    "section": "About the course",
+    "text": "About the course\nA course in the interuniversity BA in Statistics (UB–UPC). 6 ECTS: 30 hours of theory classes and 30 hours of computer practicals. Students are expected to know basic probability, statistical inference and R.\nThe goal is for students to master Bayesian modelling in both theory and practice: from designing the study that produces the data to analysing it and drawing conclusions.\n\nThe Bayesian model: likelihood, posterior distribution, prior and posterior predictive distributions, choosing the prior\nBayesian inference: the posterior as an estimator, point and interval estimation, hypothesis tests\nBayesian computation: Markov chain Monte Carlo (MCMC) simulation and chain convergence\nHierarchical models\nModel checking and model building\n\nAssessment: quizzes (10%), practical tests (20%), exam (40%) and a project (30%)."
+  },
+  {
+    "objectID": "teaching/bayesian-methods.html#syllabus",
+    "href": "teaching/bayesian-methods.html#syllabus",
+    "title": "Bayesian Methods",
+    "section": "Syllabus",
+    "text": "Syllabus\nSyllabus (PDF, in Catalan)\n← All teaching"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
     "section": "",
-    "text": "Backström, K., Lundmark, S., Vento, I., Tormos, R., Cassel, F., Sirén, R., Backström, J., Ardiaca, J., Strandberg, K., Muñoz, J., Grönlund, K. (forthcoming). The Effect of Targeting and Framing on Panel Recruitment: A Comparison Across Three Countries and Four Panels. Accepted for publication at Field Methods."
+    "text": "Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides Published\nGuinjoan, M., Rodon, T., Ardiaca, J.\nWest European Politics · 2026\nAbstractSecuring public support for climate policies remains a major challenge. Citizens’ perceptions of the costs, benefits, and distributive consequences of these policies are key factors shaping their attitudes, yet how these dimensions interact remains insufficiently understood. This question is addressed through two experimental studies in Spain. Study 1 embeds a vignette experiment in two surveys to analyse how exposure to the costs or benefits of ten climate policies affects support. Cost framing significantly reduces support, whereas benefit framing has only a modest positive effect. Study 2 implements a conjoint experiment to examine how costs, benefits, and redistributive implications jointly influence preferences for climate policy packages. Results confirm previous evidence regarding costs and benefits and highlight the central role of redistribution: citizens strongly favour policies improving the situation of the poorest, while ideological divides reveal that left-wing voters are more supportive and sensitive to redistributive cues.\nDOI \n\n\n\nThe Effect of Targeting and Framing on Panel Recruitment: A Comparison Across Three Countries and Four Panels Accepted\nBackström, K., Lundmark, S., Vento, I., Tormos, R., Cassel, F., Sirén, R., Backström, J., Ardiaca, J., Strandberg, K., Muñoz, J., Grönlund, K.\nField Methods · forthcoming\nAbstractRecruiting participants to probability-based online panels is increasingly difficult. Drawing on social exchange, leverage-salience, and prospect theory, four large-scale field experiments in Finland, Sweden, and Spain (2022–2023) were designed to assess whether targeted appeals and framing strategies could improve cooperation. Contrary to expectations, neither targeting nor framing consistently improved recruitment rates, reduced nonresponse bias, or lowered administration costs. In one case, territorial targeting with a loss frame in Catalonia produced higher recruitment but at the expense of representativeness. These findings establish boundary conditions for established theories. Whereas targeting and framing can matter in survey invitations, they have limited impact on panel recruitment, where leverage is low and message salience is weak. Our results contribute to survey methodology by showing that small textual interventions are insufficient to make a difference for panel recruitment and point toward the need for stronger, more salient, and context-sensitive designs to improve online probability panel recruitment.\n\n\n\n\nBridging the Age Gap: The Impact of Age-Specific Priming on Political Interest Conditionally accepted\nTormos, R., Galais, C., Ardiaca, J.\nPolitical Science Research and Methods · forthcoming\nAbstractThis study examines the age gap in political interest, exploring the possibility that the observed differences between age groups arise from the broad, unspecified nature of survey questions that refer generically to \"politics.\" A randomized survey experiment asked about political interest in general (control) or prompted individuals with youth-centric issues in Spain (housing, labour precarity), traditional topics (elections, parties), and contemporary issues (climate change, gender equality). Results show youth-centric topics significantly reduce the age gap, while traditional issues widen it. Contemporary issues had little effect. These findings suggest that standard survey questions used to measure political interest may inadvertently overstate the extent of youth disengagement. While not the sole explanation, this measurement effect substantially contributes to the age gap and highlights the need to align survey instruments—and broader political discourse—with issues more salient to younger audiences.\n\n\n\n\nNo matching items\n\n\n\n\n\n\n\nImproving Representativeness in Probability-Based Panel Recruitment through Adaptive Survey Design: Evidence from the Catalan Citizen Panel Working paper\nArdiaca, J., Muñoz, J., Tormos, R.\n\nAbstractThis paper evaluates the application of Adaptive Survey Design (ASD) to improve representativeness during the recruitment phase of the Catalan Citizen Panel, a probability-based push-to-web+paper panel in Catalonia. Using randomized experiments and predictive modeling on over 120,000 sampled individuals across six waves, we estimate treatment-specific response propensities and allocate recruitment efforts accordingly. Our optimization framework aims to maximize representativeness, under realistic budget constraints. Simulations suggest that ASD-based treatment assignment improves representativity compared to random or uniform allocation, with minimal impact on overall response rates. The findings offer a practical path for implementing data-driven recruitment strategies in public opinion research.\n\n\n\n\nAttribution is not enough: Natural Disasters, Climate Attitudes and Policy Preferences Working paper\nGuinjoan, M., Ardiaca, J., Falcó, A., Muñoz, J., Rodon, T., Romanin, E.\n\n\n\n\nNonresponse bias in conspiracy beliefs Working paper\nArdiaca, J.\n\n\n\n\nPolitical Drivers of Survey Nonresponse: The Role of Attitudes and Local Political Context Working paper\nArdiaca, J., Müller, K.\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "publications/targeting_framing_recruitment.html#abstract",
-    "href": "publications/targeting_framing_recruitment.html#abstract",
-    "title": "The Effect of Targeting and Framing on Panel Recruitment: A Comparison Across Three Countries and Four Panels",
-    "section": "Abstract",
-    "text": "Abstract\nRecruiting participants to probability-based online panels is increasingly difficult. Drawing on social exchange, leverage-salience, and prospect theory, four large-scale field experiments in Finland, Sweden, and Spain (2022–2023) were designed to assess whether targeted appeals and framing strategies could improve cooperation. Contrary to expectations, neither targeting nor framing consistently improved recruitment rates, reduced nonresponse bias, or lowered administration costs. In one case, territorial targeting with a loss frame in Catalonia produced higher recruitment but at the expense of representativeness. These findings establish boundary conditions for established theories. Whereas targeting and framing can matter in survey invitations, they have limited impact on panel recruitment, where leverage is low and message salience is weak. Our results contribute to survey methodology by showing that small textual interventions are insufficient to make a difference for panel recruitment and point toward the need for stronger, more salient, and context-sensitive designs to improve online probability panel recruitment."
-  },
-  {
-    "objectID": "publications/targeting_framing_recruitment.html#links",
-    "href": "publications/targeting_framing_recruitment.html#links",
-    "title": "The Effect of Targeting and Framing on Panel Recruitment: A Comparison Across Three Countries and Four Panels",
-    "section": "Links",
-    "text": "Links\nTo be added."
-  },
-  {
-    "objectID": "publications/improving-representativeness-recruitment-ASD.html",
-    "href": "publications/improving-representativeness-recruitment-ASD.html",
-    "title": "Improving Representativeness in Probability-Based Panel Recruitment through Adaptive Survey Design: Evidence from the Catalan Citizen Panel",
+    "objectID": "research.html#peer-reviewed",
+    "href": "research.html#peer-reviewed",
+    "title": "Research",
     "section": "",
-    "text": "Ardiaca, J., Muñoz, J., Tormos, R. Improving Representativeness in Probability-Based Panel Recruitment through Adaptive Survey Design: Evidence from the Catalan Citizen Panel."
+    "text": "Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides Published\nGuinjoan, M., Rodon, T., Ardiaca, J.\nWest European Politics · 2026\nAbstractSecuring public support for climate policies remains a major challenge. Citizens’ perceptions of the costs, benefits, and distributive consequences of these policies are key factors shaping their attitudes, yet how these dimensions interact remains insufficiently understood. This question is addressed through two experimental studies in Spain. Study 1 embeds a vignette experiment in two surveys to analyse how exposure to the costs or benefits of ten climate policies affects support. Cost framing significantly reduces support, whereas benefit framing has only a modest positive effect. Study 2 implements a conjoint experiment to examine how costs, benefits, and redistributive implications jointly influence preferences for climate policy packages. Results confirm previous evidence regarding costs and benefits and highlight the central role of redistribution: citizens strongly favour policies improving the situation of the poorest, while ideological divides reveal that left-wing voters are more supportive and sensitive to redistributive cues.\nDOI \n\n\n\nThe Effect of Targeting and Framing on Panel Recruitment: A Comparison Across Three Countries and Four Panels Accepted\nBackström, K., Lundmark, S., Vento, I., Tormos, R., Cassel, F., Sirén, R., Backström, J., Ardiaca, J., Strandberg, K., Muñoz, J., Grönlund, K.\nField Methods · forthcoming\nAbstractRecruiting participants to probability-based online panels is increasingly difficult. Drawing on social exchange, leverage-salience, and prospect theory, four large-scale field experiments in Finland, Sweden, and Spain (2022–2023) were designed to assess whether targeted appeals and framing strategies could improve cooperation. Contrary to expectations, neither targeting nor framing consistently improved recruitment rates, reduced nonresponse bias, or lowered administration costs. In one case, territorial targeting with a loss frame in Catalonia produced higher recruitment but at the expense of representativeness. These findings establish boundary conditions for established theories. Whereas targeting and framing can matter in survey invitations, they have limited impact on panel recruitment, where leverage is low and message salience is weak. Our results contribute to survey methodology by showing that small textual interventions are insufficient to make a difference for panel recruitment and point toward the need for stronger, more salient, and context-sensitive designs to improve online probability panel recruitment.\n\n\n\n\nBridging the Age Gap: The Impact of Age-Specific Priming on Political Interest Conditionally accepted\nTormos, R., Galais, C., Ardiaca, J.\nPolitical Science Research and Methods · forthcoming\nAbstractThis study examines the age gap in political interest, exploring the possibility that the observed differences between age groups arise from the broad, unspecified nature of survey questions that refer generically to \"politics.\" A randomized survey experiment asked about political interest in general (control) or prompted individuals with youth-centric issues in Spain (housing, labour precarity), traditional topics (elections, parties), and contemporary issues (climate change, gender equality). Results show youth-centric topics significantly reduce the age gap, while traditional issues widen it. Contemporary issues had little effect. These findings suggest that standard survey questions used to measure political interest may inadvertently overstate the extent of youth disengagement. While not the sole explanation, this measurement effect substantially contributes to the age gap and highlights the need to align survey instruments—and broader political discourse—with issues more salient to younger audiences.\n\n\n\n\nNo matching items\n\n\n\n\n\n\n\nImproving Representativeness in Probability-Based Panel Recruitment through Adaptive Survey Design: Evidence from the Catalan Citizen Panel Working paper\nArdiaca, J., Muñoz, J., Tormos, R.\n\nAbstractThis paper evaluates the application of Adaptive Survey Design (ASD) to improve representativeness during the recruitment phase of the Catalan Citizen Panel, a probability-based push-to-web+paper panel in Catalonia. Using randomized experiments and predictive modeling on over 120,000 sampled individuals across six waves, we estimate treatment-specific response propensities and allocate recruitment efforts accordingly. Our optimization framework aims to maximize representativeness, under realistic budget constraints. Simulations suggest that ASD-based treatment assignment improves representativity compared to random or uniform allocation, with minimal impact on overall response rates. The findings offer a practical path for implementing data-driven recruitment strategies in public opinion research.\n\n\n\n\nAttribution is not enough: Natural Disasters, Climate Attitudes and Policy Preferences Working paper\nGuinjoan, M., Ardiaca, J., Falcó, A., Muñoz, J., Rodon, T., Romanin, E.\n\n\n\n\nNonresponse bias in conspiracy beliefs Working paper\nArdiaca, J.\n\n\n\n\nPolitical Drivers of Survey Nonresponse: The Role of Attitudes and Local Political Context Working paper\nArdiaca, J., Müller, K.\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "publications/improving-representativeness-recruitment-ASD.html#citation",
-    "href": "publications/improving-representativeness-recruitment-ASD.html#citation",
-    "title": "Improving Representativeness in Probability-Based Panel Recruitment through Adaptive Survey Design: Evidence from the Catalan Citizen Panel",
-    "section": "",
-    "text": "Ardiaca, J., Muñoz, J., Tormos, R. Improving Representativeness in Probability-Based Panel Recruitment through Adaptive Survey Design: Evidence from the Catalan Citizen Panel."
+    "objectID": "research.html#other-publications",
+    "href": "research.html#other-publications",
+    "title": "Research",
+    "section": "Other Publications",
+    "text": "Other Publications\n\n\n\n\nEl comportamiento político y electoral en España Published\nMuñoz, J. & Ardiaca, J.\nIn Reniu, J.M. (Ed.) Manual del Sistema Político Español (pp. 395–422). Atelier · 2025\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "publications/improving-representativeness-recruitment-ASD.html#abstract",
-    "href": "publications/improving-representativeness-recruitment-ASD.html#abstract",
-    "title": "Improving Representativeness in Probability-Based Panel Recruitment through Adaptive Survey Design: Evidence from the Catalan Citizen Panel",
-    "section": "Abstract",
-    "text": "Abstract\nThis paper evaluates the application of Adaptive Survey Design (ASD) to improve representativeness during the recruitment phase of the Catalan Citizen Panel, a probability-based push-to-web+paper panel in Catalonia. Using randomized experiments and predictive modeling on over 120,000 sampled individuals across six waves, we estimate treatment-specific response propensities and allocate recruitment efforts accordingly. Our optimization framework aims to maximize representativeness, under realistic budget constraints. Simulations suggest that ASD-based treatment assignment improves representativity compared to random or uniform allocation, with minimal impact on overall response rates. The findings offer a practical path for implementing data-driven recruitment strategies in public opinion research."
-  },
-  {
-    "objectID": "publications/improving-representativeness-recruitment-ASD.html#links",
-    "href": "publications/improving-representativeness-recruitment-ASD.html#links",
-    "title": "Improving Representativeness in Probability-Based Panel Recruitment through Adaptive Survey Design: Evidence from the Catalan Citizen Panel",
-    "section": "Links",
-    "text": "Links\nTo be added."
-  },
-  {
-    "objectID": "posts/20251231_2025_reading_list.html",
-    "href": "posts/20251231_2025_reading_list.html",
-    "title": "What I Read in 2025",
-    "section": "",
-    "text": "In 2025 I tried to combine research-related material with more general non-fiction and some fiction (mostly to disconnect a bit). Adaptive Survey Design was particularly relevant for my doctoral work, while my non-fiction reading ended up focusing quite a bit on social inequality and the societal effects of new technologies. I especially enjoyed books by Patrick Radden Keefe (again, after Say Nothing) and Jonathan Haidt (who has changed my point of view on social media). I also came across books by Ingrid Robeyns and George Monbiot & Peter Hutchison in a very nice bookstore in Bristol.\nI also read several novels. Cien años de soledad by Gabriel García Márquez and Philip Roth’s The Plot Against America were probably the highlights."
-  },
-  {
-    "objectID": "posts/20251231_2025_reading_list.html#books",
-    "href": "posts/20251231_2025_reading_list.html#books",
-    "title": "What I Read in 2025",
-    "section": "📚 Books",
-    "text": "📚 Books\n\nUna família americana — J. D. Vance\n\n⭐ Cien años de soledad — Gabriel García Márquez\n\nCómo escribir y publicar una tesis doctoral — Jaime Rivera Camino\n\nEsclavos del algoritmo — Laura G. De Rivera\n\nLa idea d’Europa — George Steiner\n\nUna breu història de la igualtat — Thomas Piketty\n\nParadojas — Gareth Southwell\n\nAutocracia S.A. — Anne Applebaum\n\n⭐ The invisible doctrine. The secret history of neoliberalism — George Monbiot & Peter Hutchison\n\nYo vengo del sur. El legado de una vida política — Pepe Mujica\n\n⭐ Limitarianism. The case against extreme wealth — Ingrid Robeyns\n\nTrabajar: un amor no correspondido — Sarah Jaffe\n\nEl càstig — Guillem Sala\n\n⭐ Adaptive Survey Design — Barry Schouten, Andy Peytchev & James Wagner\n\nCómo mienten los mapas — Mark Monmonier\n\n⭐ L’imperi del dolor. La història secreta de la dinastia Sackler — Patrick Radden Keefe\n\nDigitalización Democrática — Simona Levi\n\nHijos de la medianoche — Salman Rushdie\n\nFilosofia per a exploradors polars — Erling Kagge\n\nLa utilidad de lo inútil — Nuccio Ordine\n\n⭐ La conjura contra América — Philip Roth\n\nDeep Work — Cal Newport\n\nMoral Ambition — Rutger Bregman\n\n⭐ La generación ansiosa — Jonathan Haidt\n\nSlow Productivity — Cal Newport\n\nCalling Bullshit — Carl T. Bergstrom & Jevin D. West\n\n¡Reconquista tu tiempo! — Jenny Odell"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Joel Ardiaca",
-    "section": "",
-    "text": "PhD student in Political Science\nStatistician at Centre d’Estudis d’Opinió\n\n  \n  \n  \n  \n  \n  \n\n\nI am a PhD candidate in Political Science at the Universitat de Barcelona, where I write my thesis on survey nonresponse under the supervision of Jordi Muñoz and Xavier Fernández-i-Marín. I also work as a statistician at the Centre d’Estudis d’Opinió, designing the recruitment of probability-based panels, developing adaptive survey designs and weighting survey data. I maintain the CEOdata R package."
-  },
-  {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
-    "section": "",
-    "text": "What I Read in 2025\n\n\nA year of balancing academic reading with non-fiction and a few memorable novels.\n\n\n\n\n\nDec 31, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nWhat I Read in 2024\n\n\nA mix of non-fiction, political analysis, and a few novels.\n\n\n\n\n\nDec 31, 2024\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "CV",
-    "section": "",
-    "text": "Open CV in PDF"
+    "objectID": "research.html#software",
+    "href": "research.html#software",
+    "title": "Research",
+    "section": "Software",
+    "text": "Software\n\nCEOdata R package\nEasy and convenient access to the survey microdata of the Centre d’Estudis d’Opinió (CEO), the Catalan public opinion institute. I am the maintainer.\nCRAN"
   },
   {
     "objectID": "posts/20241231_2024_reading_list.html",
@@ -140,80 +105,290 @@
     "text": "📚 Books\n\n⭐ El valor de la atención — Johann Hari\n\nLa llengua del Tercer Reich — Victor Klemperer\n\n⭐ Armas de destrucción matemática — Cathy O’Neil\n\nL’última colònia — Philippe Sands\n\nCómo funciona el mundo — Vaclav Smil\n\n⭐ Fortuna — Hernán Díaz\n\nArtificial — Mariano Sigman y Santiago Bilinkis\n\n¿Deberíamos comer carne? — Vaclav Smil\n\nQuan el món es va trencar — John Boyne\n\nUna vida a les muntanyes — Abraham Orriols\n\nQui no vulgui pols… — Toni Rodon\n\nLa ciutat i les seves muralles incertes — Haruki Murakami\n\nEuropa. Una història personal — Timothy Garton Ash\n\nDespués del trabajo — Helen Hester y Nick Srnicek\n\nAtlas novelado de los volcanes de Islandia — Leonardo Piccione\n\nSize — Vaclav Smil\n\n⭐ El juego del dinero — Gary Stevenson\n\nCómo Islandia cambió el mundo — Egill Bjarnason\n\nEspaña, el pacto y la furia — Enric Juliana\n\nEl descontento democrático — Michael J. Sandel\n\nLa cocina electoral en España — José Pablo Ferrándiz y Francisco Camas García\n\nNovela de ajedrez — Stefan Zweig\n\nLa conciencia contada por un sápiens a un neandertal — Juan José Millás y Juan Luis Arsuaga\n\nDel silenci — Sergi Bellver\n\nVeinticuatro horas en la vida de una mujer — Stefan Zweig\n\nNexus — Yuval Noah Harari\n\nDemocracia de trincheras — Lluis Orriols\n\nLos ricos no pagan IRPF — Carlos Cruzado y José M. Molinedo\n\nBournville — Jonathan Coe"
   },
   {
-    "objectID": "publications/bridging-the-age-gap.html",
-    "href": "publications/bridging-the-age-gap.html",
-    "title": "Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest",
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
     "section": "",
-    "text": "Tormos, R., Galais, C., Ardiaca, J. (forthcoming). Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest. Conditionally accepted at Political Science Research and Methods."
+    "text": "Open CV in PDF"
   },
   {
-    "objectID": "publications/bridging-the-age-gap.html#citation",
-    "href": "publications/bridging-the-age-gap.html#citation",
-    "title": "Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest",
+    "objectID": "ca/teaching/quantitative-data-analysis.html",
+    "href": "ca/teaching/quantitative-data-analysis.html",
+    "title": "Anàlisi i visualització de dades quantitatives",
     "section": "",
-    "text": "Tormos, R., Galais, C., Ardiaca, J. (forthcoming). Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest. Conditionally accepted at Political Science Research and Methods."
+    "text": "Professor assistent, amb Sergi Ferrer"
   },
   {
-    "objectID": "publications/bridging-the-age-gap.html#abstract",
-    "href": "publications/bridging-the-age-gap.html#abstract",
-    "title": "Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest",
-    "section": "Abstract",
-    "text": "Abstract\nThis study examines the age gap in political interest, exploring the possibility that the observed differences between age groups arise from the broad, unspecified nature of survey questions that refer generically to “politics.” A randomized survey experiment asked about political interest in general (control) or prompted individuals with youth-centric issues in Spain (housing, labour precarity), traditional topics (elections, parties), and contemporary issues (climate change, gender equality). Results show youth-centric topics significantly reduce the age gap, while traditional issues widen it. Contemporary issues had little effect. These findings suggest that standard survey questions used to measure political interest may inadvertently overstate the extent of youth disengagement. While not the sole explanation, this measurement effect substantially contributes to the age gap and highlights the need to align survey instruments—and broader political discourse—with issues more salient to younger audiences."
+    "objectID": "ca/teaching/quantitative-data-analysis.html#el-meu-paper",
+    "href": "ca/teaching/quantitative-data-analysis.html#el-meu-paper",
+    "title": "Anàlisi i visualització de dades quantitatives",
+    "section": "El meu paper",
+    "text": "El meu paper\nVaig ser professor assistent d’aquesta assignatura en línia, treballant amb Sergi Ferrer."
   },
   {
-    "objectID": "publications/bridging-the-age-gap.html#links",
-    "href": "publications/bridging-the-age-gap.html#links",
-    "title": "Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest",
-    "section": "Links",
-    "text": "Links\nTo be added."
+    "objectID": "ca/teaching/quantitative-data-analysis.html#sobre-lassignatura",
+    "href": "ca/teaching/quantitative-data-analysis.html#sobre-lassignatura",
+    "title": "Anàlisi i visualització de dades quantitatives",
+    "section": "Sobre l’assignatura",
+    "text": "Sobre l’assignatura\nAssignatura de tercer curs compartida pels graus de Relacions Internacionals, Sociologia i Ciència Política de la UOC. 6 ECTS, en línia i en català, de febrer a juliol de 2026.\nÉs una introducció molt pràctica a l’anàlisi de dades amb R i RStudio: no cal cap coneixement previ i hi ha poques equacions. L’alumnat aprèn a explorar, transformar i visualitzar qualsevol base de dades que trobi a la xarxa i, després, a resumir variables i les relacions entre elles.\n\nIntroducció: per què l’anàlisi quantitativa, iniciació a RStudio, l’estructura de dades d’R, treballar amb Quarto\nQuè és una variable? Explorar, transformar i visualitzar dades\nCom podem resumir una variable? Representacions gràfiques i mesures univariants\nAnàlisi inferencial amb una variable categòrica\nAnàlisi inferencial amb dues variables numèriques"
   },
   {
-    "objectID": "publications/public-support-for-climate-policies.html",
-    "href": "publications/public-support-for-climate-policies.html",
-    "title": "Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides",
+    "objectID": "ca/teaching/quantitative-data-analysis.html#pla-docent",
+    "href": "ca/teaching/quantitative-data-analysis.html#pla-docent",
+    "title": "Anàlisi i visualització de dades quantitatives",
+    "section": "Pla docent",
+    "text": "Pla docent\nPla docent (PDF)\n← Tota la docència"
+  },
+  {
+    "objectID": "ca/teaching/advanced-statistical-modelling.html",
+    "href": "ca/teaching/advanced-statistical-modelling.html",
+    "title": "Modelització Estadística Avançada",
     "section": "",
-    "text": "Guinjoan, M., Rodon, T., Ardiaca, J. (2026). Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides. West European Politics. DOI: 10.1080/01402382.2026.2701769."
+    "text": "Coprofessor · meitat bayesiana de l’assignatura"
   },
   {
-    "objectID": "publications/public-support-for-climate-policies.html#citation",
-    "href": "publications/public-support-for-climate-policies.html#citation",
-    "title": "Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides",
+    "objectID": "ca/teaching/advanced-statistical-modelling.html#el-meu-paper",
+    "href": "ca/teaching/advanced-statistical-modelling.html#el-meu-paper",
+    "title": "Modelització Estadística Avançada",
+    "section": "El meu paper",
+    "text": "El meu paper\nImparteixo aquesta assignatura de manera compartida: m’encarrego de la segona meitat, dedicada a l’anàlisi de dades bayesiana."
+  },
+  {
+    "objectID": "ca/teaching/advanced-statistical-modelling.html#sobre-lassignatura",
+    "href": "ca/teaching/advanced-statistical-modelling.html#sobre-lassignatura",
+    "title": "Modelització Estadística Avançada",
+    "section": "Sobre l’assignatura",
+    "text": "Sobre l’assignatura\nAssignatura optativa del Màster en Ciència de Dades de la Facultat d’Informàtica de Barcelona (FIB, UPC). 6 ECTS, impartida en anglès.\nLa part que imparteixo inclou:\n\nEl model bayesià: el model estadístic, la funció de versemblança, la distribució a priori i a posteriori\nInferència bayesiana: estimació puntual i per interval, proves d’hipòtesi\nComputació bayesiana: simulació de Montecarlo basada en cadenes de Markov (MCMC) i control de la convergència\nModels jeràrquics\nValidació i comprovació del model"
+  },
+  {
+    "objectID": "ca/teaching/advanced-statistical-modelling.html#pla-docent",
+    "href": "ca/teaching/advanced-statistical-modelling.html#pla-docent",
+    "title": "Modelització Estadística Avançada",
+    "section": "Pla docent",
+    "text": "Pla docent\nPla docent (PDF)\n← Tota la docència"
+  },
+  {
+    "objectID": "ca/posts/20251231_2025_reading_list.html",
+    "href": "ca/posts/20251231_2025_reading_list.html",
+    "title": "Què vaig llegir el 2025",
     "section": "",
-    "text": "Guinjoan, M., Rodon, T., Ardiaca, J. (2026). Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides. West European Politics. DOI: 10.1080/01402382.2026.2701769."
+    "text": "El 2025 vaig intentar combinar lectures relacionades amb la recerca amb no-ficció més general i una mica de ficció (sobretot per desconnectar una mica). Adaptive Survey Design va ser especialment rellevant per a la meva tesi doctoral, mentre que les lectures de no-ficció es van acabar centrant força en la desigualtat social i els efectes de les noves tecnologies en la societat. Vaig gaudir especialment dels llibres de Patrick Radden Keefe (de nou, després de Say Nothing) i de Jonathan Haidt (que m’ha fet canviar el punt de vista sobre les xarxes socials). També vaig descobrir llibres d’Ingrid Robeyns i de George Monbiot i Peter Hutchison en una llibreria molt bonica de Bristol.\nTambé vaig llegir diverses novel·les. Cien años de soledad de Gabriel García Márquez i La conjura contra América de Philip Roth en van ser probablement les més destacades."
   },
   {
-    "objectID": "publications/public-support-for-climate-policies.html#abstract",
-    "href": "publications/public-support-for-climate-policies.html#abstract",
-    "title": "Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides",
-    "section": "Abstract",
-    "text": "Abstract\nSecuring public support for climate policies remains a major challenge. Citizens’ perceptions of the costs, benefits, and distributive consequences of these policies are key factors shaping their attitudes, yet how these dimensions interact remains insufficiently understood. This question is addressed through two experimental studies in Spain. Study 1 embeds a vignette experiment in two surveys to analyse how exposure to the costs or benefits of ten climate policies affects support. Cost framing significantly reduces support, whereas benefit framing has only a modest positive effect. Study 2 implements a conjoint experiment to examine how costs, benefits, and redistributive implications jointly influence preferences for climate policy packages. Results confirm previous evidence regarding costs and benefits and highlight the central role of redistribution: citizens strongly favour policies improving the situation of the poorest, while ideological divides reveal that left-wing voters are more supportive and sensitive to redistributive cues."
+    "objectID": "ca/posts/20251231_2025_reading_list.html#llibres",
+    "href": "ca/posts/20251231_2025_reading_list.html#llibres",
+    "title": "Què vaig llegir el 2025",
+    "section": "📚 Llibres",
+    "text": "📚 Llibres\n\nUna família americana — J. D. Vance\n\n⭐ Cien años de soledad — Gabriel García Márquez\n\nCómo escribir y publicar una tesis doctoral — Jaime Rivera Camino\n\nEsclavos del algoritmo — Laura G. De Rivera\n\nLa idea d’Europa — George Steiner\n\nUna breu història de la igualtat — Thomas Piketty\n\nParadojas — Gareth Southwell\n\nAutocracia S.A. — Anne Applebaum\n\n⭐ The invisible doctrine. The secret history of neoliberalism — George Monbiot & Peter Hutchison\n\nYo vengo del sur. El legado de una vida política — Pepe Mujica\n\n⭐ Limitarianism. The case against extreme wealth — Ingrid Robeyns\n\nTrabajar: un amor no correspondido — Sarah Jaffe\n\nEl càstig — Guillem Sala\n\n⭐ Adaptive Survey Design — Barry Schouten, Andy Peytchev & James Wagner\n\nCómo mienten los mapas — Mark Monmonier\n\n⭐ L’imperi del dolor. La història secreta de la dinastia Sackler — Patrick Radden Keefe\n\nDigitalización Democrática — Simona Levi\n\nHijos de la medianoche — Salman Rushdie\n\nFilosofia per a exploradors polars — Erling Kagge\n\nLa utilidad de lo inútil — Nuccio Ordine\n\n⭐ La conjura contra América — Philip Roth\n\nDeep Work — Cal Newport\n\nMoral Ambition — Rutger Bregman\n\n⭐ La generación ansiosa — Jonathan Haidt\n\nSlow Productivity — Cal Newport\n\nCalling Bullshit — Carl T. Bergstrom & Jevin D. West\n\n¡Reconquista tu tiempo! — Jenny Odell"
   },
   {
-    "objectID": "publications/public-support-for-climate-policies.html#links",
-    "href": "publications/public-support-for-climate-policies.html#links",
-    "title": "Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides",
-    "section": "Links",
-    "text": "Links\nDOI: 10.1080/01402382.2026.2701769"
-  },
-  {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
+    "objectID": "ca/index.html",
+    "href": "ca/index.html",
+    "title": "Joel Ardiaca",
     "section": "",
-    "text": "Guinjoan, M., Rodon, T., Ardiaca, J. (2026). Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides. West European Politics. DOI: 10.1080/01402382.2026.2701769.\n\n\nBackström, K., Lundmark, S., Vento, I., Tormos, R., Cassel, F., Sirén, R., Backström, J., Ardiaca, J., Strandberg, K., Muñoz, J., Grönlund, K. (forthcoming). The Effect of Targeting and Framing on Panel Recruitment: A Comparison Across Three Countries and Four Panels. Accepted for publication at Field Methods.\n\n\nTormos, R., Galais, C., Ardiaca, J. (forthcoming). Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest. Conditionally accepted at Political Science Research and Methods.\n\n\nNo matching items\n\n\n\n\n\n\nArdiaca, J., Muñoz, J., Tormos, R. Improving Representativeness in Probability-Based Panel Recruitment through Adaptive Survey Design: Evidence from the Catalan Citizen Panel.\n\n\nGuinjoan, M., Ardiaca, J., Falcó, A., Muñoz, J., Rodon, T., Romanin, E. Attribution is not enough: Natural Disasters, Climate Attitudes and Policy Preferences.\n\n\nArdiaca, J. Nonresponse bias in conspiracy beliefs.\n\n\nArdiaca, J., Müller, K. Political Drivers of Survey Nonresponse: The Role of Attitudes and Local Political Context.\n\n\nNo matching items"
+    "text": "Doctorand en Ciència Política\nEstadístic al Centre d’Estudis d’Opinió\n\n  \n  \n  \n  \n  \n  \n\n\nSoc doctorand en Ciència Política a la Universitat de Barcelona, on faig la tesi sobre la no-resposta a les enquestes sota la direcció de Jordi Muñoz i Xavier Fernández-i-Marín. També treballo com a estadístic al Centre d’Estudis d’Opinió, on dissenyo el reclutament de panels probabilístics, desenvolupo dissenys adaptatius d’enquesta i pondero dades d’enquesta. Mantinc el paquet d’R CEOdata."
   },
   {
-    "objectID": "research.html#peer-reviewed",
-    "href": "research.html#peer-reviewed",
-    "title": "Research",
+    "objectID": "ca/blog.html",
+    "href": "ca/blog.html",
+    "title": "Blog",
     "section": "",
-    "text": "Guinjoan, M., Rodon, T., Ardiaca, J. (2026). Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides. West European Politics. DOI: 10.1080/01402382.2026.2701769.\n\n\nBackström, K., Lundmark, S., Vento, I., Tormos, R., Cassel, F., Sirén, R., Backström, J., Ardiaca, J., Strandberg, K., Muñoz, J., Grönlund, K. (forthcoming). The Effect of Targeting and Framing on Panel Recruitment: A Comparison Across Three Countries and Four Panels. Accepted for publication at Field Methods.\n\n\nTormos, R., Galais, C., Ardiaca, J. (forthcoming). Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest. Conditionally accepted at Political Science Research and Methods.\n\n\nNo matching items\n\n\n\n\n\n\nArdiaca, J., Muñoz, J., Tormos, R. Improving Representativeness in Probability-Based Panel Recruitment through Adaptive Survey Design: Evidence from the Catalan Citizen Panel.\n\n\nGuinjoan, M., Ardiaca, J., Falcó, A., Muñoz, J., Rodon, T., Romanin, E. Attribution is not enough: Natural Disasters, Climate Attitudes and Policy Preferences.\n\n\nArdiaca, J. Nonresponse bias in conspiracy beliefs.\n\n\nArdiaca, J., Müller, K. Political Drivers of Survey Nonresponse: The Role of Attitudes and Local Political Context.\n\n\nNo matching items"
+    "text": "Què vaig llegir el 2025\n\n\nUn any combinant lectures acadèmiques amb no-ficció i algunes novel·les memorables.\n\n\n\n\n\n31 de des. 2025\n\n\n\n\n\n\n\n\n\n\n\n\nQuè vaig llegir el 2024\n\n\nUna barreja de no-ficció, anàlisi política i algunes novel·les.\n\n\n\n\n\n31 de des. 2024\n\n\n\n\n\nCap element coincident"
   },
   {
-    "objectID": "research.html#other-publications",
-    "href": "research.html#other-publications",
-    "title": "Research",
-    "section": "Other Publications",
-    "text": "Other Publications\n\n\n\nMuñoz, J. & Ardiaca, J. (2025). El comportamiento político y electoral en España. In Reniu, J.M. (Ed.) Manual del Sistema Político Español (pp. 395–422). Atelier.\n\n\nNo matching items"
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "What I Read in 2025\n\n\nA year of balancing academic reading with non-fiction and a few memorable novels.\n\n\n\n\n\nDec 31, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nWhat I Read in 2024\n\n\nA mix of non-fiction, political analysis, and a few novels.\n\n\n\n\n\nDec 31, 2024\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "ca/cv.html",
+    "href": "ca/cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "Obre el CV en PDF"
+  },
+  {
+    "objectID": "ca/posts/20241231_2024_reading_list.html",
+    "href": "ca/posts/20241231_2024_reading_list.html",
+    "title": "Què vaig llegir el 2024",
+    "section": "",
+    "text": "Tot i que el 2024 no vaig tenir gaire temps per llegir, vaig trobar uns quants llibres que sens dubte van valer la pena. En no-ficció, n’hi ha dos que destaquen clarament per sobre de la resta: Stolen Focus de Johann Hari i Weapons of Math Destruction de Cathy O’Neil, tots dos molt influents en la manera com penso sobre les noves tecnologies.\nTambé em va impressionar especialment The Trading Game de Gary Stevenson, que es troba a mig camí entre la ficció i la no-ficció. Tot i ser autobiogràfic, ofereix una mirada molt reveladora sobre com funcionen els mercats financers. A més, em va descobrir Stevenson com a personatge, que em va semblar fascinant.\nPer a la feina, llibres com La cocina electoral en España i Democracia de trincheras em van ser especialment útils per entendre millor les enquestes i el comportament polític.\nFinalment, pel que fa a la ficció, la novel·la més destacada de l’any va ser Fortuna, tant pel contingut com per la manera com està escrita."
+  },
+  {
+    "objectID": "ca/posts/20241231_2024_reading_list.html#llibres",
+    "href": "ca/posts/20241231_2024_reading_list.html#llibres",
+    "title": "Què vaig llegir el 2024",
+    "section": "📚 Llibres",
+    "text": "📚 Llibres\n\n⭐ El valor de la atención — Johann Hari\n\nLa llengua del Tercer Reich — Victor Klemperer\n\n⭐ Armas de destrucción matemática — Cathy O’Neil\n\nL’última colònia — Philippe Sands\n\nCómo funciona el mundo — Vaclav Smil\n\n⭐ Fortuna — Hernán Díaz\n\nArtificial — Mariano Sigman y Santiago Bilinkis\n\n¿Deberíamos comer carne? — Vaclav Smil\n\nQuan el món es va trencar — John Boyne\n\nUna vida a les muntanyes — Abraham Orriols\n\nQui no vulgui pols… — Toni Rodon\n\nLa ciutat i les seves muralles incertes — Haruki Murakami\n\nEuropa. Una història personal — Timothy Garton Ash\n\nDespués del trabajo — Helen Hester y Nick Srnicek\n\nAtlas novelado de los volcanes de Islandia — Leonardo Piccione\n\nSize — Vaclav Smil\n\n⭐ El juego del dinero — Gary Stevenson\n\nCómo Islandia cambió el mundo — Egill Bjarnason\n\nEspaña, el pacto y la furia — Enric Juliana\n\nEl descontento democrático — Michael J. Sandel\n\nLa cocina electoral en España — José Pablo Ferrándiz y Francisco Camas García\n\nNovela de ajedrez — Stefan Zweig\n\nLa conciencia contada por un sápiens a un neandertal — Juan José Millás y Juan Luis Arsuaga\n\nDel silenci — Sergi Bellver\n\nVeinticuatro horas en la vida de una mujer — Stefan Zweig\n\nNexus — Yuval Noah Harari\n\nDemocracia de trincheras — Lluis Orriols\n\nLos ricos no pagan IRPF — Carlos Cruzado y José M. Molinedo\n\nBournville — Jonathan Coe"
+  },
+  {
+    "objectID": "ca/research.html",
+    "href": "ca/research.html",
+    "title": "Recerca",
+    "section": "",
+    "text": "Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides Publicat\nGuinjoan, M., Rodon, T., Ardiaca, J.\nWest European Politics · 2026\nResumSecuring public support for climate policies remains a major challenge. Citizens’ perceptions of the costs, benefits, and distributive consequences of these policies are key factors shaping their attitudes, yet how these dimensions interact remains insufficiently understood. This question is addressed through two experimental studies in Spain. Study 1 embeds a vignette experiment in two surveys to analyse how exposure to the costs or benefits of ten climate policies affects support. Cost framing significantly reduces support, whereas benefit framing has only a modest positive effect. Study 2 implements a conjoint experiment to examine how costs, benefits, and redistributive implications jointly influence preferences for climate policy packages. Results confirm previous evidence regarding costs and benefits and highlight the central role of redistribution: citizens strongly favour policies improving the situation of the poorest, while ideological divides reveal that left-wing voters are more supportive and sensitive to redistributive cues.\nDOI \n\n\n\nThe Effect of Targeting and Framing on Panel Recruitment: A Comparison Across Three Countries and Four Panels Acceptat\nBackström, K., Lundmark, S., Vento, I., Tormos, R., Cassel, F., Sirén, R., Backström, J., Ardiaca, J., Strandberg, K., Muñoz, J., Grönlund, K.\nField Methods · pendent de publicació\nResumRecruiting participants to probability-based online panels is increasingly difficult. Drawing on social exchange, leverage-salience, and prospect theory, four large-scale field experiments in Finland, Sweden, and Spain (2022–2023) were designed to assess whether targeted appeals and framing strategies could improve cooperation. Contrary to expectations, neither targeting nor framing consistently improved recruitment rates, reduced nonresponse bias, or lowered administration costs. In one case, territorial targeting with a loss frame in Catalonia produced higher recruitment but at the expense of representativeness. These findings establish boundary conditions for established theories. Whereas targeting and framing can matter in survey invitations, they have limited impact on panel recruitment, where leverage is low and message salience is weak. Our results contribute to survey methodology by showing that small textual interventions are insufficient to make a difference for panel recruitment and point toward the need for stronger, more salient, and context-sensitive designs to improve online probability panel recruitment.\n\n\n\n\nBridging the Age Gap: The Impact of Age-Specific Priming on Political Interest Acceptat amb condicions\nTormos, R., Galais, C., Ardiaca, J.\nPolitical Science Research and Methods · pendent de publicació\nResumThis study examines the age gap in political interest, exploring the possibility that the observed differences between age groups arise from the broad, unspecified nature of survey questions that refer generically to \"politics.\" A randomized survey experiment asked about political interest in general (control) or prompted individuals with youth-centric issues in Spain (housing, labour precarity), traditional topics (elections, parties), and contemporary issues (climate change, gender equality). Results show youth-centric topics significantly reduce the age gap, while traditional issues widen it. Contemporary issues had little effect. These findings suggest that standard survey questions used to measure political interest may inadvertently overstate the extent of youth disengagement. While not the sole explanation, this measurement effect substantially contributes to the age gap and highlights the need to align survey instruments—and broader political discourse—with issues more salient to younger audiences.\n\n\n\n\nCap element coincident\n\n\n\n\n\n\n\nImproving Representativeness in Probability-Based Panel Recruitment through Adaptive Survey Design: Evidence from the Catalan Citizen Panel Document de treball\nArdiaca, J., Muñoz, J., Tormos, R.\n\nResumThis paper evaluates the application of Adaptive Survey Design (ASD) to improve representativeness during the recruitment phase of the Catalan Citizen Panel, a probability-based push-to-web+paper panel in Catalonia. Using randomized experiments and predictive modeling on over 120,000 sampled individuals across six waves, we estimate treatment-specific response propensities and allocate recruitment efforts accordingly. Our optimization framework aims to maximize representativeness, under realistic budget constraints. Simulations suggest that ASD-based treatment assignment improves representativity compared to random or uniform allocation, with minimal impact on overall response rates. The findings offer a practical path for implementing data-driven recruitment strategies in public opinion research.\n\n\n\n\nAttribution is not enough: Natural Disasters, Climate Attitudes and Policy Preferences Document de treball\nGuinjoan, M., Ardiaca, J., Falcó, A., Muñoz, J., Rodon, T., Romanin, E.\n\n\n\n\nNonresponse bias in conspiracy beliefs Document de treball\nArdiaca, J.\n\n\n\n\nPolitical Drivers of Survey Nonresponse: The Role of Attitudes and Local Political Context Document de treball\nArdiaca, J., Müller, K.\n\n\n\n\nCap element coincident"
+  },
+  {
+    "objectID": "ca/research.html#articles-revisats-per-parells",
+    "href": "ca/research.html#articles-revisats-per-parells",
+    "title": "Recerca",
+    "section": "",
+    "text": "Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides Publicat\nGuinjoan, M., Rodon, T., Ardiaca, J.\nWest European Politics · 2026\nResumSecuring public support for climate policies remains a major challenge. Citizens’ perceptions of the costs, benefits, and distributive consequences of these policies are key factors shaping their attitudes, yet how these dimensions interact remains insufficiently understood. This question is addressed through two experimental studies in Spain. Study 1 embeds a vignette experiment in two surveys to analyse how exposure to the costs or benefits of ten climate policies affects support. Cost framing significantly reduces support, whereas benefit framing has only a modest positive effect. Study 2 implements a conjoint experiment to examine how costs, benefits, and redistributive implications jointly influence preferences for climate policy packages. Results confirm previous evidence regarding costs and benefits and highlight the central role of redistribution: citizens strongly favour policies improving the situation of the poorest, while ideological divides reveal that left-wing voters are more supportive and sensitive to redistributive cues.\nDOI \n\n\n\nThe Effect of Targeting and Framing on Panel Recruitment: A Comparison Across Three Countries and Four Panels Acceptat\nBackström, K., Lundmark, S., Vento, I., Tormos, R., Cassel, F., Sirén, R., Backström, J., Ardiaca, J., Strandberg, K., Muñoz, J., Grönlund, K.\nField Methods · pendent de publicació\nResumRecruiting participants to probability-based online panels is increasingly difficult. Drawing on social exchange, leverage-salience, and prospect theory, four large-scale field experiments in Finland, Sweden, and Spain (2022–2023) were designed to assess whether targeted appeals and framing strategies could improve cooperation. Contrary to expectations, neither targeting nor framing consistently improved recruitment rates, reduced nonresponse bias, or lowered administration costs. In one case, territorial targeting with a loss frame in Catalonia produced higher recruitment but at the expense of representativeness. These findings establish boundary conditions for established theories. Whereas targeting and framing can matter in survey invitations, they have limited impact on panel recruitment, where leverage is low and message salience is weak. Our results contribute to survey methodology by showing that small textual interventions are insufficient to make a difference for panel recruitment and point toward the need for stronger, more salient, and context-sensitive designs to improve online probability panel recruitment.\n\n\n\n\nBridging the Age Gap: The Impact of Age-Specific Priming on Political Interest Acceptat amb condicions\nTormos, R., Galais, C., Ardiaca, J.\nPolitical Science Research and Methods · pendent de publicació\nResumThis study examines the age gap in political interest, exploring the possibility that the observed differences between age groups arise from the broad, unspecified nature of survey questions that refer generically to \"politics.\" A randomized survey experiment asked about political interest in general (control) or prompted individuals with youth-centric issues in Spain (housing, labour precarity), traditional topics (elections, parties), and contemporary issues (climate change, gender equality). Results show youth-centric topics significantly reduce the age gap, while traditional issues widen it. Contemporary issues had little effect. These findings suggest that standard survey questions used to measure political interest may inadvertently overstate the extent of youth disengagement. While not the sole explanation, this measurement effect substantially contributes to the age gap and highlights the need to align survey instruments—and broader political discourse—with issues more salient to younger audiences.\n\n\n\n\nCap element coincident\n\n\n\n\n\n\n\nImproving Representativeness in Probability-Based Panel Recruitment through Adaptive Survey Design: Evidence from the Catalan Citizen Panel Document de treball\nArdiaca, J., Muñoz, J., Tormos, R.\n\nResumThis paper evaluates the application of Adaptive Survey Design (ASD) to improve representativeness during the recruitment phase of the Catalan Citizen Panel, a probability-based push-to-web+paper panel in Catalonia. Using randomized experiments and predictive modeling on over 120,000 sampled individuals across six waves, we estimate treatment-specific response propensities and allocate recruitment efforts accordingly. Our optimization framework aims to maximize representativeness, under realistic budget constraints. Simulations suggest that ASD-based treatment assignment improves representativity compared to random or uniform allocation, with minimal impact on overall response rates. The findings offer a practical path for implementing data-driven recruitment strategies in public opinion research.\n\n\n\n\nAttribution is not enough: Natural Disasters, Climate Attitudes and Policy Preferences Document de treball\nGuinjoan, M., Ardiaca, J., Falcó, A., Muñoz, J., Rodon, T., Romanin, E.\n\n\n\n\nNonresponse bias in conspiracy beliefs Document de treball\nArdiaca, J.\n\n\n\n\nPolitical Drivers of Survey Nonresponse: The Role of Attitudes and Local Political Context Document de treball\nArdiaca, J., Müller, K.\n\n\n\n\nCap element coincident"
+  },
+  {
+    "objectID": "ca/research.html#altres-publicacions",
+    "href": "ca/research.html#altres-publicacions",
+    "title": "Recerca",
+    "section": "Altres publicacions",
+    "text": "Altres publicacions\n\n\n\n\nEl comportamiento político y electoral en España Publicat\nMuñoz, J. & Ardiaca, J.\nIn Reniu, J.M. (Ed.) Manual del Sistema Político Español (pp. 395–422). Atelier · 2025\n\n\n\n\nCap element coincident"
+  },
+  {
+    "objectID": "ca/research.html#programari",
+    "href": "ca/research.html#programari",
+    "title": "Recerca",
+    "section": "Programari",
+    "text": "Programari\n\nCEOdata Paquet d’R\nAccés fàcil a les microdades de les enquestes del Centre d’Estudis d’Opinió (CEO), l’institut d’opinió pública de Catalunya. En soc el mantenidor.\nCRAN"
+  },
+  {
+    "objectID": "ca/teaching/bayesian-methods.html",
+    "href": "ca/teaching/bayesian-methods.html",
+    "title": "Mètodes Bayesians",
+    "section": "",
+    "text": "Sessions pràctiques"
+  },
+  {
+    "objectID": "ca/teaching/bayesian-methods.html#el-meu-paper",
+    "href": "ca/teaching/bayesian-methods.html#el-meu-paper",
+    "title": "Mètodes Bayesians",
+    "section": "El meu paper",
+    "text": "El meu paper\nImparteixo les sessions pràctiques: classes amb ordinador en què l’alumnat treballa casos pràctics i ajusta amb R i JAGS els models vistos a les classes de teoria. El curs 2026–27 l’assignatura està coordinada per Ignasi Puig."
+  },
+  {
+    "objectID": "ca/teaching/bayesian-methods.html#sobre-lassignatura",
+    "href": "ca/teaching/bayesian-methods.html#sobre-lassignatura",
+    "title": "Mètodes Bayesians",
+    "section": "Sobre l’assignatura",
+    "text": "Sobre l’assignatura\nAssignatura del Grau interuniversitari en Estadística (UB–UPC). 6 ECTS: 30 hores de classes de teoria i 30 hores de pràctiques amb ordinador. Es recomana tenir nocions bàsiques de probabilitat, inferència estadística i R.\nL’objectiu és que l’alumnat domini la modelització bayesiana tant en la teoria com en la pràctica: des del disseny de l’estudi que genera les dades fins a l’anàlisi i les conclusions.\n\nEl model bayesià: funció de versemblança, distribució a posteriori, distribucions predictives a priori i a posteriori, elecció de la distribució a priori\nInferència bayesiana: la distribució a posteriori com a estimador, estimació puntual i per interval, proves d’hipòtesi\nComputació bayesiana: simulació de Montecarlo basada en cadenes de Markov (MCMC) i convergència de les cadenes\nModels jeràrquics\nValidació i construcció de models\n\nAvaluació: qüestionaris (10%), proves pràctiques (20%), examen (40%) i un treball (30%)."
+  },
+  {
+    "objectID": "ca/teaching/bayesian-methods.html#pla-docent",
+    "href": "ca/teaching/bayesian-methods.html#pla-docent",
+    "title": "Mètodes Bayesians",
+    "section": "Pla docent",
+    "text": "Pla docent\nPla docent (PDF)\n← Tota la docència"
+  },
+  {
+    "objectID": "ca/teaching.html",
+    "href": "ca/teaching.html",
+    "title": "Docència",
+    "section": "",
+    "text": "Modelització Estadística Avançada 2026–27\nUniversitat Politècnica de Catalunya (UPC)\nMàster en Ciència de Dades\nCoprofessor · meitat bayesiana de l’assignatura\nDetalls → Pla docent (PDF)"
+  },
+  {
+    "objectID": "ca/teaching.html#màster",
+    "href": "ca/teaching.html#màster",
+    "title": "Docència",
+    "section": "",
+    "text": "Modelització Estadística Avançada 2026–27\nUniversitat Politècnica de Catalunya (UPC)\nMàster en Ciència de Dades\nCoprofessor · meitat bayesiana de l’assignatura\nDetalls → Pla docent (PDF)"
+  },
+  {
+    "objectID": "ca/teaching.html#grau",
+    "href": "ca/teaching.html#grau",
+    "title": "Docència",
+    "section": "Grau",
+    "text": "Grau\n\nMètodes Bayesians 2026–27\nUniversitat de Barcelona – Universitat Politècnica de Catalunya (UB–UPC)\nGrau interuniversitari en Estadística\nSessions pràctiques\nDetalls → Pla docent (PDF)\n\n\nAnàlisi i visualització de dades quantitatives 2025–26\nUniversitat Oberta de Catalunya (UOC)\nGraus de Relacions Internacionals, Sociologia i Ciència Política\nProfessor assistent, amb Sergi Ferrer\nDetalls → Pla docent (PDF)"
+  },
+  {
+    "objectID": "ca/teaching.html#cursos-breus-i-conferències",
+    "href": "ca/teaching.html#cursos-breus-i-conferències",
+    "title": "Docència",
+    "section": "Cursos breus i conferències",
+    "text": "Cursos breus i conferències\n\nIntroducció a l’estadística amb R 2026\nEscola d’Administració Pública de Catalunya (EAPC)\nCurs per a personal de l’Administració pública\nDocent · curs de 16 hores\nMaterials →\n\n\nIntroducció a l’estadística amb Jamovi 2025\nEscola d’Administració Pública de Catalunya (EAPC)\nCurs per a personal de l’Administració pública\nDocent · curs de 16 hores\n\n\nMillorar el flux de treball i la gestió de dades amb R 2023–24, 2024–25\nUniversitat de Barcelona (UB)\nPostgrau en Anàlisi de Dades per a l’Anàlisi Política i la Gestió Pública\nDocent · sessió de 4 hores"
+  },
+  {
+    "objectID": "ca/teaching.html#elaboració-de-materials-docents",
+    "href": "ca/teaching.html#elaboració-de-materials-docents",
+    "title": "Docència",
+    "section": "Elaboració de materials docents",
+    "text": "Elaboració de materials docents\n\nExercicis pràctics d’anàlisi electoral amb R 2024\nUniversitat Autònoma de Barcelona (UAB)\nAutor dels materials del curs"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Joel Ardiaca",
+    "section": "",
+    "text": "PhD student in Political Science\nStatistician at Centre d’Estudis d’Opinió\n\n  \n  \n  \n  \n  \n  \n\n\nI am a PhD candidate in Political Science at the Universitat de Barcelona, where I write my thesis on survey nonresponse under the supervision of Jordi Muñoz and Xavier Fernández-i-Marín. I also work as a statistician at the Centre d’Estudis d’Opinió, designing the recruitment of probability-based panels, developing adaptive survey designs and weighting survey data. I maintain the CEOdata R package."
+  },
+  {
+    "objectID": "posts/20251231_2025_reading_list.html",
+    "href": "posts/20251231_2025_reading_list.html",
+    "title": "What I Read in 2025",
+    "section": "",
+    "text": "In 2025 I tried to combine research-related material with more general non-fiction and some fiction (mostly to disconnect a bit). Adaptive Survey Design was particularly relevant for my doctoral work, while my non-fiction reading ended up focusing quite a bit on social inequality and the societal effects of new technologies. I especially enjoyed books by Patrick Radden Keefe (again, after Say Nothing) and Jonathan Haidt (who has changed my point of view on social media). I also came across books by Ingrid Robeyns and George Monbiot & Peter Hutchison in a very nice bookstore in Bristol.\nI also read several novels. Cien años de soledad by Gabriel García Márquez and Philip Roth’s The Plot Against America were probably the highlights."
+  },
+  {
+    "objectID": "posts/20251231_2025_reading_list.html#books",
+    "href": "posts/20251231_2025_reading_list.html#books",
+    "title": "What I Read in 2025",
+    "section": "📚 Books",
+    "text": "📚 Books\n\nUna família americana — J. D. Vance\n\n⭐ Cien años de soledad — Gabriel García Márquez\n\nCómo escribir y publicar una tesis doctoral — Jaime Rivera Camino\n\nEsclavos del algoritmo — Laura G. De Rivera\n\nLa idea d’Europa — George Steiner\n\nUna breu història de la igualtat — Thomas Piketty\n\nParadojas — Gareth Southwell\n\nAutocracia S.A. — Anne Applebaum\n\n⭐ The invisible doctrine. The secret history of neoliberalism — George Monbiot & Peter Hutchison\n\nYo vengo del sur. El legado de una vida política — Pepe Mujica\n\n⭐ Limitarianism. The case against extreme wealth — Ingrid Robeyns\n\nTrabajar: un amor no correspondido — Sarah Jaffe\n\nEl càstig — Guillem Sala\n\n⭐ Adaptive Survey Design — Barry Schouten, Andy Peytchev & James Wagner\n\nCómo mienten los mapas — Mark Monmonier\n\n⭐ L’imperi del dolor. La història secreta de la dinastia Sackler — Patrick Radden Keefe\n\nDigitalización Democrática — Simona Levi\n\nHijos de la medianoche — Salman Rushdie\n\nFilosofia per a exploradors polars — Erling Kagge\n\nLa utilidad de lo inútil — Nuccio Ordine\n\n⭐ La conjura contra América — Philip Roth\n\nDeep Work — Cal Newport\n\nMoral Ambition — Rutger Bregman\n\n⭐ La generación ansiosa — Jonathan Haidt\n\nSlow Productivity — Cal Newport\n\nCalling Bullshit — Carl T. Bergstrom & Jevin D. West\n\n¡Reconquista tu tiempo! — Jenny Odell"
+  },
+  {
+    "objectID": "teaching/advanced-statistical-modelling.html",
+    "href": "teaching/advanced-statistical-modelling.html",
+    "title": "Advanced Statistical Modelling",
+    "section": "",
+    "text": "Co-instructor · Bayesian half of the course"
+  },
+  {
+    "objectID": "teaching/advanced-statistical-modelling.html#my-role",
+    "href": "teaching/advanced-statistical-modelling.html#my-role",
+    "title": "Advanced Statistical Modelling",
+    "section": "My role",
+    "text": "My role\nI co-teach this course: I teach the second half, on Bayesian data analysis."
+  },
+  {
+    "objectID": "teaching/advanced-statistical-modelling.html#about-the-course",
+    "href": "teaching/advanced-statistical-modelling.html#about-the-course",
+    "title": "Advanced Statistical Modelling",
+    "section": "About the course",
+    "text": "About the course\nAn elective course in the MA in Data Science at the Barcelona School of Informatics (FIB, UPC). 6 ECTS, taught in English.\nThe part I teach covers:\n\nThe Bayesian model: statistical models, the likelihood function, prior and posterior\nBayesian inference: point and interval estimation, hypothesis testing\nBayesian computation: Markov chain Monte Carlo (MCMC) simulation and monitoring convergence\nHierarchical models\nModel checking and validation"
+  },
+  {
+    "objectID": "teaching/advanced-statistical-modelling.html#syllabus",
+    "href": "teaching/advanced-statistical-modelling.html#syllabus",
+    "title": "Advanced Statistical Modelling",
+    "section": "Syllabus",
+    "text": "Syllabus\nSyllabus (PDF, in Catalan)\n← All teaching"
+  },
+  {
+    "objectID": "teaching/quantitative-data-analysis.html",
+    "href": "teaching/quantitative-data-analysis.html",
+    "title": "Analysis and Visualization of Quantitative Data",
+    "section": "",
+    "text": "Teaching assistant, with Sergi Ferrer"
+  },
+  {
+    "objectID": "teaching/quantitative-data-analysis.html#my-role",
+    "href": "teaching/quantitative-data-analysis.html#my-role",
+    "title": "Analysis and Visualization of Quantitative Data",
+    "section": "My role",
+    "text": "My role\nI was a teaching assistant in this online course, working with Sergi Ferrer."
+  },
+  {
+    "objectID": "teaching/quantitative-data-analysis.html#about-the-course",
+    "href": "teaching/quantitative-data-analysis.html#about-the-course",
+    "title": "Analysis and Visualization of Quantitative Data",
+    "section": "About the course",
+    "text": "About the course\nA third-year course shared by the UOC’s BAs in International Relations, Sociology and Political Science. 6 ECTS, taught online in Catalan, from February to July 2026.\nIt is a very practical introduction to data analysis with R and RStudio: no previous knowledge is needed, and there are few equations. Students learn to explore, transform and visualize any dataset they find online, and then to summarize variables and the relationships between them.\n\nIntroduction: why quantitative analysis, getting started with RStudio, R data structures, working with Quarto\nWhat is a variable? Exploring, transforming and visualizing data\nSummarizing a variable: graphs and univariate measures\nInferential analysis with a categorical variable\nInferential analysis with two numerical variables"
+  },
+  {
+    "objectID": "teaching/quantitative-data-analysis.html#syllabus",
+    "href": "teaching/quantitative-data-analysis.html#syllabus",
+    "title": "Analysis and Visualization of Quantitative Data",
+    "section": "Syllabus",
+    "text": "Syllabus\nSyllabus (PDF, in Catalan)\n← All teaching"
   }
 ]

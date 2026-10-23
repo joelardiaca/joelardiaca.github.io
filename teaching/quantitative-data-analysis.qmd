@@ -1,0 +1,29 @@
+---
+title: "Analysis and Visualization of Quantitative Data"
+subtitle: "BA in International Relations, Sociology and Political Science · Universitat Oberta de Catalunya (UOC) · 2025–26"
+description: "Analysis and Visualization of Quantitative Data (UOC): a practical introduction to data analysis with R. Joel Ardiaca was a teaching assistant, with Sergi Ferrer."
+---
+
+[Teaching assistant, with Sergi Ferrer]{.course-role}
+
+## My role
+
+I was a **teaching assistant** in this online course, working with Sergi Ferrer.
+
+## About the course
+
+A third-year course shared by the UOC's BAs in International Relations, Sociology and Political Science. 6 ECTS, taught online in Catalan, from February to July 2026.
+
+It is a very practical introduction to data analysis with R and RStudio: no previous knowledge is needed, and there are few equations. Students learn to explore, transform and visualize any dataset they find online, and then to summarize variables and the relationships between them.
+
+1. Introduction: why quantitative analysis, getting started with RStudio, R data structures, working with Quarto
+2. What is a variable? Exploring, transforming and visualizing data
+3. Summarizing a variable: graphs and univariate measures
+4. Inferential analysis with a categorical variable
+5. Inferential analysis with two numerical variables
+
+## Syllabus
+
+[Syllabus (PDF, in Catalan)](../files/teaching/uoc-quantitative-data-analysis-syllabus-2025-26.pdf){.btn .btn-sm .btn-outline-primary target="_blank"}
+
+[← All teaching](../teaching.qmd)

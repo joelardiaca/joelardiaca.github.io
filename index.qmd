@@ -1,6 +1,8 @@
 ---
 title: "Joel Ardiaca"
+description: "Joel Ardiaca: statistician at the Centre d'Estudis d'Opinió and PhD candidate at the Universitat de Barcelona, researching survey nonresponse and public opinion."
 image: images/Foto_corporativa_rodona.png
+include-in-header: _person-jsonld.html
 about:
   template: jolla
   image: images/Foto_corporativa_rodona.png

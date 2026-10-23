@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ca" xml:lang="ca"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Modelització Estadística Avançada (Màster en Ciència de Dades, UPC): Joel Ardiaca imparteix la meitat bayesiana, amb inferència bayesiana, MCMC i models jeràrquics.">
 
-<title>Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest – Joel Ardiaca</title>
+<title>Modelització Estadística Avançada – Joel Ardiaca</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -29,28 +30,28 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../">
-<link href="../images/Foto_corporativa_rodona.png" rel="icon" type="image/png">
-<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/popper.min.js"></script>
-<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-5d274da0ed2b3069538826f257d95d1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f0dd5b9fcd83670a9a929d45aad16b55.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-5d274da0ed2b3069538826f257d95d1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../images/Foto_corporativa_rodona.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-5d274da0ed2b3069538826f257d95d1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-f0dd5b9fcd83670a9a929d45aad16b55.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-5d274da0ed2b3069538826f257d95d1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -65,31 +66,72 @@ ul.task-list li input[type="checkbox"] {
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
+    "search-no-results-text": "Cap resultat",
+    "search-matching-documents-text": "documents que coincideixen",
+    "search-copy-link-title": "Copia l'enllaç a la cerca",
+    "search-hide-matches-text": "Amaga les coincidències addicionals",
+    "search-more-match-text": "altra coincidència en aquest document",
+    "search-more-matches-text": "altres coincidències en aquest document",
+    "search-clear-button-title": "Neteja",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
+    "search-detached-cancel-button-title": "Cancel·la",
+    "search-submit-button-title": "Envia",
+    "search-label": "Cerca"
   }
 }</script>
 <!-- GoatCounter visitor statistics: https://joelardiaca.goatcounter.com -->
 <script data-goatcounter="https://joelardiaca.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<!-- Google Search Console: paste the verification code and uncomment -->
+<!-- <meta name="google-site-verification" content="PASTE_CODE_HERE"> -->
+<!-- EN / CA toggle in the navbar, and Catalan navbar on pages under /ca/.
+     Every English page at /<path> has its Catalan version at /ca/<path>. -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const inCa = path => /^\/ca(\/|$)/.test(path);
+  const here = location.pathname;
+  const isCa = inCa(here);
+
+  const toggle = [...document.querySelectorAll("#quarto-header a.nav-link")]
+    .find(a => a.textContent.trim() === "EN / CA");
+  if (toggle) {
+    toggle.href = isCa ? (here.replace(/^\/ca/, "") || "/") : "/ca" + here;
+    toggle.setAttribute("aria-label", isCa ? "English" : "Català");
+    toggle.querySelector(".menu-text").innerHTML = isCa
+      ? '<span class="lang-other">EN</span> / <strong>CA</strong>'
+      : '<strong>EN</strong> / <span class="lang-other">CA</span>';
+  }
+  if (!isCa) return;
+
+  const labels = { Home: "Inici", Research: "Recerca", Teaching: "Docència" };
+  document.querySelectorAll("#quarto-header a.navbar-brand, #quarto-header a.nav-link").forEach(a => {
+    if (a === toggle) return;
+    const url = new URL(a.href, location.href);
+    if (url.origin === location.origin && !inCa(url.pathname)) {
+      a.href = "/ca" + url.pathname;
+    }
+    const text = a.querySelector(".menu-text");
+    if (text && labels[text.textContent.trim()]) {
+      text.textContent = labels[text.textContent.trim()];
+    }
+  });
+  document.querySelectorAll(".nav-footer em").forEach(em => {
+    em.innerHTML = em.innerHTML.replace("Built with", "Fet amb");
+  });
+});
+</script>
+<link rel="alternate" hreflang="en" href="https://joelardiaca.github.io/teaching/advanced-statistical-modelling.html">
+<link rel="alternate" hreflang="ca" href="https://joelardiaca.github.io/ca/teaching/advanced-statistical-modelling.html">
+<link rel="alternate" hreflang="x-default" href="https://joelardiaca.github.io/teaching/advanced-statistical-modelling.html">
 
 
-<link rel="stylesheet" href="../styles.css">
-<meta property="og:title" content="Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest – Joel Ardiaca">
-<meta property="og:description" content="Personal website of Joel Ardiaca: research on survey methodology, nonresponse, and public opinion.">
-<meta property="og:image" content="https://joelardiaca.github.io/publications/images/Foto_corporativa_rodona.png">
+<link rel="stylesheet" href="../../styles.css">
+<meta property="og:title" content="Modelització Estadística Avançada – Joel Ardiaca">
+<meta property="og:description" content="Modelització Estadística Avançada (Màster en Ciència de Dades, UPC): Joel Ardiaca imparteix la meitat bayesiana, amb inferència bayesiana, MCMC i models jeràrquics.">
+<meta property="og:image" content="https://joelardiaca.github.io/ca/teaching/images/Foto_corporativa_rodona.png">
 <meta property="og:site_name" content="Joel Ardiaca">
-<meta name="twitter:title" content="Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest – Joel Ardiaca">
-<meta name="twitter:description" content="Personal website of Joel Ardiaca: research on survey methodology, nonresponse, and public opinion.">
-<meta name="twitter:image" content="https://joelardiaca.github.io/publications/images/Foto_corporativa_rodona.png">
+<meta name="twitter:title" content="Modelització Estadística Avançada – Joel Ardiaca">
+<meta name="twitter:description" content="Modelització Estadística Avançada (Màster en Ciència de Dades, UPC): Joel Ardiaca imparteix la meitat bayesiana, amb inferència bayesiana, MCMC i models jeràrquics.">
+<meta name="twitter:image" content="https://joelardiaca.github.io/ca/teaching/images/Foto_corporativa_rodona.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -262,34 +304,34 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../index.html">
+    <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Joel Ardiaca</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Cerca"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Commuta la navegació" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
+    <a class="nav-link" href="../../index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../research.html"> 
+    <a class="nav-link" href="../../research.html"> 
 <span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../teaching.html"> 
+    <a class="nav-link" href="../../teaching.html"> 
 <span class="menu-text">Teaching</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../blog.html"> 
+    <a class="nav-link" href="../../blog.html"> 
 <span class="menu-text">Blog</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../cv.html"> 
+    <a class="nav-link" href="../../cv.html"> 
 <span class="menu-text">CV</span></a>
   </li>  
 </ul>
@@ -309,10 +351,14 @@ ul.task-list li input[type="checkbox"] {
 </i> 
 <span class="menu-text"></span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../ca/index.html"> 
+<span class="menu-text">EN / CA</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Commuta el mode fosc"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -328,9 +374,15 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest</h1>
+<h1 class="title">Modelització Estadística Avançada</h1>
+<p class="subtitle lead">Màster en Ciència de Dades · Universitat Politècnica de Catalunya (UPC) · 2026–27</p>
 </div>
 
+<div>
+  <div class="description">
+    Modelització Estadística Avançada (Màster en Ciència de Dades, UPC): Joel Ardiaca imparteix la meitat bayesiana, amb inferència bayesiana, MCMC i models jeràrquics.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -345,17 +397,27 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="citation" class="level2">
-<h2 class="anchored" data-anchor-id="citation">Citation</h2>
-<p>Tormos, R., Galais, C., Ardiaca, J. (forthcoming). Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest. Conditionally accepted at <em>Political Science Research and Methods</em>.</p>
+<p><span class="course-role">Coprofessor · meitat bayesiana de l’assignatura</span></p>
+<section id="el-meu-paper" class="level2">
+<h2 class="anchored" data-anchor-id="el-meu-paper">El meu paper</h2>
+<p>Imparteixo aquesta assignatura de manera compartida: m’encarrego de la segona meitat, dedicada a l’<strong>anàlisi de dades bayesiana</strong>.</p>
 </section>
-<section id="abstract" class="level2">
-<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
-<p>This study examines the age gap in political interest, exploring the possibility that the observed differences between age groups arise from the broad, unspecified nature of survey questions that refer generically to “politics.” A randomized survey experiment asked about political interest in general (control) or prompted individuals with youth-centric issues in Spain (housing, labour precarity), traditional topics (elections, parties), and contemporary issues (climate change, gender equality). Results show youth-centric topics significantly reduce the age gap, while traditional issues widen it. Contemporary issues had little effect. These findings suggest that standard survey questions used to measure political interest may inadvertently overstate the extent of youth disengagement. While not the sole explanation, this measurement effect substantially contributes to the age gap and highlights the need to align survey instruments—and broader political discourse—with issues more salient to younger audiences.</p>
+<section id="sobre-lassignatura" class="level2">
+<h2 class="anchored" data-anchor-id="sobre-lassignatura">Sobre l’assignatura</h2>
+<p>Assignatura optativa del Màster en Ciència de Dades de la Facultat d’Informàtica de Barcelona (FIB, UPC). 6 ECTS, impartida en anglès.</p>
+<p>La part que imparteixo inclou:</p>
+<ol type="1">
+<li>El model bayesià: el model estadístic, la funció de versemblança, la distribució a priori i a posteriori</li>
+<li>Inferència bayesiana: estimació puntual i per interval, proves d’hipòtesi</li>
+<li>Computació bayesiana: simulació de Montecarlo basada en cadenes de Markov (MCMC) i control de la convergència</li>
+<li>Models jeràrquics</li>
+<li>Validació i comprovació del model</li>
+</ol>
 </section>
-<section id="links" class="level2">
-<h2 class="anchored" data-anchor-id="links">Links</h2>
-<p><em>To be added.</em></p>
+<section id="pla-docent" class="level2">
+<h2 class="anchored" data-anchor-id="pla-docent">Pla docent</h2>
+<p><a href="../../files/teaching/upc-advanced-statistical-modelling-syllabus-2026-27.pdf" class="btn btn-sm btn-outline-primary" target="_blank">Pla docent (PDF)</a></p>
+<p><a href="../../ca/teaching.html">← Tota la docència</a></p>
 
 
 </section>
@@ -399,12 +461,12 @@ ul.task-list li input[type="checkbox"] {
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
+      button.setAttribute("title", "Copiat!");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
+        button.setAttribute("data-bs-title", "Copiat!");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",

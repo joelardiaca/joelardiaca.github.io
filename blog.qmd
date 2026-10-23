@@ -1,7 +1,8 @@
 ---
 title: "Blog"
+description: "Blog of Joel Ardiaca: reading lists and notes on statistics, surveys and political science."
 listing:
-  contents: posts
+  contents: "/posts/*.qmd"
   sort: "date desc"
   type: default
 ---

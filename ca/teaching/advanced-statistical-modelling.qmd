@@ -1,0 +1,29 @@
+---
+title: "Modelització Estadística Avançada"
+subtitle: "Màster en Ciència de Dades · Universitat Politècnica de Catalunya (UPC) · 2026–27"
+description: "Modelització Estadística Avançada (Màster en Ciència de Dades, UPC): Joel Ardiaca imparteix la meitat bayesiana, amb inferència bayesiana, MCMC i models jeràrquics."
+---
+
+[Coprofessor · meitat bayesiana de l'assignatura]{.course-role}
+
+## El meu paper
+
+Imparteixo aquesta assignatura de manera compartida: m'encarrego de la segona meitat, dedicada a l'**anàlisi de dades bayesiana**.
+
+## Sobre l'assignatura
+
+Assignatura optativa del Màster en Ciència de Dades de la Facultat d'Informàtica de Barcelona (FIB, UPC). 6 ECTS, impartida en anglès.
+
+La part que imparteixo inclou:
+
+1. El model bayesià: el model estadístic, la funció de versemblança, la distribució a priori i a posteriori
+2. Inferència bayesiana: estimació puntual i per interval, proves d'hipòtesi
+3. Computació bayesiana: simulació de Montecarlo basada en cadenes de Markov (MCMC) i control de la convergència
+4. Models jeràrquics
+5. Validació i comprovació del model
+
+## Pla docent
+
+[Pla docent (PDF)](../../files/teaching/upc-advanced-statistical-modelling-syllabus-2026-27.pdf){.btn .btn-sm .btn-outline-primary target="_blank"}
+
+[← Tota la docència](../teaching.qmd)

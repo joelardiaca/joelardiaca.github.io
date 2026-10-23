@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ca" xml:lang="ca"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Cursos impartits per Joel Ardiaca: estadística bayesiana, modelització estadística i anàlisi de dades amb R a la UPC, la UB, la UOC i l’EAPC.">
 
-<title>Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides – Joel Ardiaca</title>
+<title>Docència – Joel Ardiaca</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -65,31 +66,72 @@ ul.task-list li input[type="checkbox"] {
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
+    "search-no-results-text": "Cap resultat",
+    "search-matching-documents-text": "documents que coincideixen",
+    "search-copy-link-title": "Copia l'enllaç a la cerca",
+    "search-hide-matches-text": "Amaga les coincidències addicionals",
+    "search-more-match-text": "altra coincidència en aquest document",
+    "search-more-matches-text": "altres coincidències en aquest document",
+    "search-clear-button-title": "Neteja",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
+    "search-detached-cancel-button-title": "Cancel·la",
+    "search-submit-button-title": "Envia",
+    "search-label": "Cerca"
   }
 }</script>
 <!-- GoatCounter visitor statistics: https://joelardiaca.goatcounter.com -->
 <script data-goatcounter="https://joelardiaca.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<!-- Google Search Console: paste the verification code and uncomment -->
+<!-- <meta name="google-site-verification" content="PASTE_CODE_HERE"> -->
+<!-- EN / CA toggle in the navbar, and Catalan navbar on pages under /ca/.
+     Every English page at /<path> has its Catalan version at /ca/<path>. -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const inCa = path => /^\/ca(\/|$)/.test(path);
+  const here = location.pathname;
+  const isCa = inCa(here);
+
+  const toggle = [...document.querySelectorAll("#quarto-header a.nav-link")]
+    .find(a => a.textContent.trim() === "EN / CA");
+  if (toggle) {
+    toggle.href = isCa ? (here.replace(/^\/ca/, "") || "/") : "/ca" + here;
+    toggle.setAttribute("aria-label", isCa ? "English" : "Català");
+    toggle.querySelector(".menu-text").innerHTML = isCa
+      ? '<span class="lang-other">EN</span> / <strong>CA</strong>'
+      : '<strong>EN</strong> / <span class="lang-other">CA</span>';
+  }
+  if (!isCa) return;
+
+  const labels = { Home: "Inici", Research: "Recerca", Teaching: "Docència" };
+  document.querySelectorAll("#quarto-header a.navbar-brand, #quarto-header a.nav-link").forEach(a => {
+    if (a === toggle) return;
+    const url = new URL(a.href, location.href);
+    if (url.origin === location.origin && !inCa(url.pathname)) {
+      a.href = "/ca" + url.pathname;
+    }
+    const text = a.querySelector(".menu-text");
+    if (text && labels[text.textContent.trim()]) {
+      text.textContent = labels[text.textContent.trim()];
+    }
+  });
+  document.querySelectorAll(".nav-footer em").forEach(em => {
+    em.innerHTML = em.innerHTML.replace("Built with", "Fet amb");
+  });
+});
+</script>
+<link rel="alternate" hreflang="en" href="https://joelardiaca.github.io/teaching.html">
+<link rel="alternate" hreflang="ca" href="https://joelardiaca.github.io/ca/teaching.html">
+<link rel="alternate" hreflang="x-default" href="https://joelardiaca.github.io/teaching.html">
 
 
 <link rel="stylesheet" href="../styles.css">
-<meta property="og:title" content="Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides – Joel Ardiaca">
-<meta property="og:description" content="Personal website of Joel Ardiaca: research on survey methodology, nonresponse, and public opinion.">
-<meta property="og:image" content="https://joelardiaca.github.io/publications/images/Foto_corporativa_rodona.png">
+<meta property="og:title" content="Docència – Joel Ardiaca">
+<meta property="og:description" content="Cursos impartits per Joel Ardiaca: estadística bayesiana, modelització estadística i anàlisi de dades amb R a la UPC, la UB, la UOC i l’EAPC.">
+<meta property="og:image" content="https://joelardiaca.github.io/ca/images/Foto_corporativa_rodona.png">
 <meta property="og:site_name" content="Joel Ardiaca">
-<meta name="twitter:title" content="Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides – Joel Ardiaca">
-<meta name="twitter:description" content="Personal website of Joel Ardiaca: research on survey methodology, nonresponse, and public opinion.">
-<meta name="twitter:image" content="https://joelardiaca.github.io/publications/images/Foto_corporativa_rodona.png">
+<meta name="twitter:title" content="Docència – Joel Ardiaca">
+<meta name="twitter:description" content="Cursos impartits per Joel Ardiaca: estadística bayesiana, modelització estadística i anàlisi de dades amb R a la UPC, la UB, la UOC i l’EAPC.">
+<meta name="twitter:image" content="https://joelardiaca.github.io/ca/images/Foto_corporativa_rodona.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -266,8 +308,8 @@ ul.task-list li input[type="checkbox"] {
     <span class="navbar-title">Joel Ardiaca</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Cerca"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Commuta la navegació" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -309,10 +351,14 @@ ul.task-list li input[type="checkbox"] {
 </i> 
 <span class="menu-text"></span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../ca/index.html"> 
+<span class="menu-text">EN / CA</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Commuta el mode fosc"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -328,9 +374,14 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides</h1>
+<h1 class="title">Docència</h1>
 </div>
 
+<div>
+  <div class="description">
+    Cursos impartits per Joel Ardiaca: estadística bayesiana, modelització estadística i anàlisi de dades amb R a la UPC, la UB, la UOC i l’EAPC.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -345,17 +396,62 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="citation" class="level2">
-<h2 class="anchored" data-anchor-id="citation">Citation</h2>
-<p>Guinjoan, M., Rodon, T., Ardiaca, J. (2026). Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides. <em>West European Politics</em>. DOI: <a href="https://doi.org/10.1080/01402382.2026.2701769">10.1080/01402382.2026.2701769</a>.</p>
+<section id="màster" class="level2">
+<h2 class="anchored" data-anchor-id="màster">Màster</h2>
+<div class="course-card">
+<p><span class="course-title">Modelització Estadística Avançada</span> <span class="course-period">2026–27</span></p>
+<p>Universitat Politècnica de Catalunya (UPC)</p>
+<p><span class="course-meta">Màster en Ciència de Dades</span></p>
+<p><span class="course-role">Coprofessor · meitat bayesiana de l’assignatura</span></p>
+<p><a href="../ca/teaching/advanced-statistical-modelling.html" class="btn btn-sm btn-outline-primary">Detalls →</a> <a href="../files/teaching/upc-advanced-statistical-modelling-syllabus-2026-27.pdf" class="btn btn-sm btn-outline-secondary" target="_blank">Pla docent (PDF)</a></p>
+</div>
 </section>
-<section id="abstract" class="level2">
-<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
-<p>Securing public support for climate policies remains a major challenge. Citizens’ perceptions of the costs, benefits, and distributive consequences of these policies are key factors shaping their attitudes, yet how these dimensions interact remains insufficiently understood. This question is addressed through two experimental studies in Spain. Study 1 embeds a vignette experiment in two surveys to analyse how exposure to the costs or benefits of ten climate policies affects support. Cost framing significantly reduces support, whereas benefit framing has only a modest positive effect. Study 2 implements a conjoint experiment to examine how costs, benefits, and redistributive implications jointly influence preferences for climate policy packages. Results confirm previous evidence regarding costs and benefits and highlight the central role of redistribution: citizens strongly favour policies improving the situation of the poorest, while ideological divides reveal that left-wing voters are more supportive and sensitive to redistributive cues.</p>
+<section id="grau" class="level2">
+<h2 class="anchored" data-anchor-id="grau">Grau</h2>
+<div class="course-card">
+<p><span class="course-title">Mètodes Bayesians</span> <span class="course-period">2026–27</span></p>
+<p>Universitat de Barcelona – Universitat Politècnica de Catalunya (UB–UPC)</p>
+<p><span class="course-meta">Grau interuniversitari en Estadística</span></p>
+<p><span class="course-role">Sessions pràctiques</span></p>
+<p><a href="../ca/teaching/bayesian-methods.html" class="btn btn-sm btn-outline-primary">Detalls →</a> <a href="../files/teaching/ub-upc-bayesian-methods-syllabus-2026-27.pdf" class="btn btn-sm btn-outline-secondary" target="_blank">Pla docent (PDF)</a></p>
+</div>
+<div class="course-card">
+<p><span class="course-title">Anàlisi i visualització de dades quantitatives</span> <span class="course-period">2025–26</span></p>
+<p>Universitat Oberta de Catalunya (UOC)</p>
+<p><span class="course-meta">Graus de Relacions Internacionals, Sociologia i Ciència Política</span></p>
+<p><span class="course-role">Professor assistent, amb Sergi Ferrer</span></p>
+<p><a href="../ca/teaching/quantitative-data-analysis.html" class="btn btn-sm btn-outline-primary">Detalls →</a> <a href="../files/teaching/uoc-quantitative-data-analysis-syllabus-2025-26.pdf" class="btn btn-sm btn-outline-secondary" target="_blank">Pla docent (PDF)</a></p>
+</div>
 </section>
-<section id="links" class="level2">
-<h2 class="anchored" data-anchor-id="links">Links</h2>
-<p>DOI: <a href="https://doi.org/10.1080/01402382.2026.2701769">10.1080/01402382.2026.2701769</a></p>
+<section id="cursos-breus-i-conferències" class="level2">
+<h2 class="anchored" data-anchor-id="cursos-breus-i-conferències">Cursos breus i conferències</h2>
+<div class="course-card">
+<p><span class="course-title">Introducció a l’estadística amb R</span> <span class="course-period">2026</span></p>
+<p>Escola d’Administració Pública de Catalunya (EAPC)</p>
+<p><span class="course-meta">Curs per a personal de l’Administració pública</span></p>
+<p><span class="course-role">Docent · curs de 16 hores</span></p>
+<p><a href="https://joelardiaca.github.io/estadistica-r-eapc-2026/" class="btn btn-sm btn-outline-primary" target="_blank" rel="noopener noreferrer">Materials →</a></p>
+</div>
+<div class="course-card">
+<p><span class="course-title">Introducció a l’estadística amb Jamovi</span> <span class="course-period">2025</span></p>
+<p>Escola d’Administració Pública de Catalunya (EAPC)</p>
+<p><span class="course-meta">Curs per a personal de l’Administració pública</span></p>
+<p><span class="course-role">Docent · curs de 16 hores</span></p>
+</div>
+<div class="course-card">
+<p><span class="course-title">Millorar el flux de treball i la gestió de dades amb R</span> <span class="course-period">2023–24, 2024–25</span></p>
+<p>Universitat de Barcelona (UB)</p>
+<p><span class="course-meta">Postgrau en Anàlisi de Dades per a l’Anàlisi Política i la Gestió Pública</span></p>
+<p><span class="course-role">Docent · sessió de 4 hores</span></p>
+</div>
+</section>
+<section id="elaboració-de-materials-docents" class="level2">
+<h2 class="anchored" data-anchor-id="elaboració-de-materials-docents">Elaboració de materials docents</h2>
+<div class="course-card">
+<p><span class="course-title">Exercicis pràctics d’anàlisi electoral amb R</span> <span class="course-period">2024</span></p>
+<p>Universitat Autònoma de Barcelona (UAB)</p>
+<p><span class="course-role">Autor dels materials del curs</span></p>
+</div>
 
 
 </section>
@@ -399,12 +495,12 @@ ul.task-list li input[type="checkbox"] {
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
+      button.setAttribute("title", "Copiat!");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
+        button.setAttribute("data-bs-title", "Copiat!");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",

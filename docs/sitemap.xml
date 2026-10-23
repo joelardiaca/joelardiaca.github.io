@@ -2,46 +2,82 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://joelardiaca.github.io/teaching.html</loc>
-    <lastmod>2026-10-21T07:27:14.649Z</lastmod>
+    <lastmod>2026-10-23T08:01:17.176Z</lastmod>
   </url>
   <url>
-    <loc>https://joelardiaca.github.io/publications/targeting_framing_recruitment.html</loc>
-    <lastmod>2026-10-07T09:25:03.250Z</lastmod>
+    <loc>https://joelardiaca.github.io/teaching/bayesian-methods.html</loc>
+    <lastmod>2026-10-23T08:01:29.885Z</lastmod>
   </url>
   <url>
-    <loc>https://joelardiaca.github.io/publications/improving-representativeness-recruitment-ASD.html</loc>
-    <lastmod>2026-10-07T09:25:05.465Z</lastmod>
-  </url>
-  <url>
-    <loc>https://joelardiaca.github.io/posts/20251231_2025_reading_list.html</loc>
-    <lastmod>2026-04-29T13:47:06.674Z</lastmod>
-  </url>
-  <url>
-    <loc>https://joelardiaca.github.io/index.html</loc>
-    <lastmod>2026-10-21T07:38:04.451Z</lastmod>
-  </url>
-  <url>
-    <loc>https://joelardiaca.github.io/blog.html</loc>
-    <lastmod>2026-04-29T13:48:04.022Z</lastmod>
-  </url>
-  <url>
-    <loc>https://joelardiaca.github.io/cv.html</loc>
-    <lastmod>2026-02-23T13:37:43.372Z</lastmod>
+    <loc>https://joelardiaca.github.io/research.html</loc>
+    <lastmod>2026-10-23T08:00:39.143Z</lastmod>
   </url>
   <url>
     <loc>https://joelardiaca.github.io/posts/20241231_2024_reading_list.html</loc>
     <lastmod>2026-04-29T13:47:05.238Z</lastmod>
   </url>
   <url>
-    <loc>https://joelardiaca.github.io/publications/bridging-the-age-gap.html</loc>
-    <lastmod>2026-10-07T09:25:04.384Z</lastmod>
+    <loc>https://joelardiaca.github.io/cv.html</loc>
+    <lastmod>2026-10-23T08:01:06.990Z</lastmod>
   </url>
   <url>
-    <loc>https://joelardiaca.github.io/publications/public-support-for-climate-policies.html</loc>
-    <lastmod>2026-10-07T09:25:02.180Z</lastmod>
+    <loc>https://joelardiaca.github.io/ca/teaching/quantitative-data-analysis.html</loc>
+    <lastmod>2026-10-23T08:02:19.858Z</lastmod>
   </url>
   <url>
-    <loc>https://joelardiaca.github.io/research.html</loc>
-    <lastmod>2026-10-07T09:25:44.922Z</lastmod>
+    <loc>https://joelardiaca.github.io/ca/teaching/advanced-statistical-modelling.html</loc>
+    <lastmod>2026-10-23T08:02:17.717Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joelardiaca.github.io/ca/posts/20251231_2025_reading_list.html</loc>
+    <lastmod>2026-10-23T08:02:36.231Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joelardiaca.github.io/ca/index.html</loc>
+    <lastmod>2026-10-23T08:01:43.714Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joelardiaca.github.io/ca/blog.html</loc>
+    <lastmod>2026-10-23T08:05:00.090Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joelardiaca.github.io/blog.html</loc>
+    <lastmod>2026-10-23T08:04:02.021Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joelardiaca.github.io/ca/cv.html</loc>
+    <lastmod>2026-10-23T08:01:58.618Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joelardiaca.github.io/ca/posts/20241231_2024_reading_list.html</loc>
+    <lastmod>2026-10-23T08:02:36.020Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joelardiaca.github.io/ca/research.html</loc>
+    <lastmod>2026-10-23T08:01:56.406Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joelardiaca.github.io/ca/teaching/bayesian-methods.html</loc>
+    <lastmod>2026-10-23T08:02:18.786Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joelardiaca.github.io/ca/teaching.html</loc>
+    <lastmod>2026-10-23T08:01:46.237Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joelardiaca.github.io/index.html</loc>
+    <lastmod>2026-10-23T08:01:16.047Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joelardiaca.github.io/posts/20251231_2025_reading_list.html</loc>
+    <lastmod>2026-04-29T13:47:06.674Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joelardiaca.github.io/teaching/advanced-statistical-modelling.html</loc>
+    <lastmod>2026-10-23T08:01:28.779Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joelardiaca.github.io/teaching/quantitative-data-analysis.html</loc>
+    <lastmod>2026-10-23T08:01:30.961Z</lastmod>
   </url>
 </urlset>

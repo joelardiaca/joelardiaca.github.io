@@ -1,25 +1,34 @@
 ---
 title: "Teaching"
+description: "Courses taught by Joel Ardiaca: Bayesian statistics, statistical modelling and data analysis with R at UPC, UB, UOC and the EAPC."
 ---
 
 ## Graduate
 
 ::: {.course-card}
-[Advanced Statistical Modeling]{.course-title} [2026–27]{.course-period}
+[Advanced Statistical Modelling]{.course-title} [2026–27]{.course-period}
 
 Universitat Politècnica de Catalunya (UPC)
 
 [MA in Data Science]{.course-meta}
+
+[Co-instructor · Bayesian half of the course]{.course-role}
+
+[Details →](teaching/advanced-statistical-modelling.qmd){.btn .btn-sm .btn-outline-primary} [Syllabus (PDF)](files/teaching/upc-advanced-statistical-modelling-syllabus-2026-27.pdf){.btn .btn-sm .btn-outline-secondary target="_blank"}
 :::
 
 ## Undergraduate
 
 ::: {.course-card}
-[Bayesian Modeling]{.course-title} [2026–27]{.course-period}
+[Bayesian Methods]{.course-title} [2026–27]{.course-period}
 
-Universitat Politècnica de Catalunya (UPC)
+Universitat de Barcelona – Universitat Politècnica de Catalunya (UB–UPC)
 
-[BA in Statistics]{.course-meta}
+[BA in Statistics (interuniversity)]{.course-meta}
+
+[Practical sessions]{.course-role}
+
+[Details →](teaching/bayesian-methods.qmd){.btn .btn-sm .btn-outline-primary} [Syllabus (PDF)](files/teaching/ub-upc-bayesian-methods-syllabus-2026-27.pdf){.btn .btn-sm .btn-outline-secondary target="_blank"}
 :::
 
 ::: {.course-card}
@@ -27,35 +36,45 @@ Universitat Politècnica de Catalunya (UPC)
 
 Universitat Oberta de Catalunya (UOC)
 
-[BA in International Relations, Sociology and Political Science · Teaching assistant, with Sergi Ferrer]{.course-meta}
+[BA in International Relations, Sociology and Political Science]{.course-meta}
+
+[Teaching assistant, with Sergi Ferrer]{.course-role}
+
+[Details →](teaching/quantitative-data-analysis.qmd){.btn .btn-sm .btn-outline-primary} [Syllabus (PDF)](files/teaching/uoc-quantitative-data-analysis-syllabus-2025-26.pdf){.btn .btn-sm .btn-outline-secondary target="_blank"}
 :::
 
 ## Short Courses and Lectures
 
 ::: {.course-card}
-[Basic Statistics with R (16h)]{.course-title} [2026]{.course-period}
+[Basic Statistics with R]{.course-title} [2026]{.course-period}
 
 Escola d'Administració Pública de Catalunya (EAPC)
 
 [Course for public servants · «Introducció a l'estadística amb R», in Catalan]{.course-meta}
 
+[Instructor · 16-hour course]{.course-role}
+
 [Materials →](https://joelardiaca.github.io/estadistica-r-eapc-2026/){.btn .btn-sm .btn-outline-primary target="_blank" rel="noopener noreferrer"}
 :::
 
 ::: {.course-card}
-[Introduction to Statistics with Jamovi (16h)]{.course-title} [2025]{.course-period}
+[Introduction to Statistics with Jamovi]{.course-title} [2025]{.course-period}
 
 Escola d'Administració Pública de Catalunya (EAPC)
 
 [Course for public servants]{.course-meta}
+
+[Instructor · 16-hour course]{.course-role}
 :::
 
 ::: {.course-card}
-[Improving Workflow and Data Management with R (4h)]{.course-title} [2023–24, 2024–25]{.course-period}
+[Improving Workflow and Data Management with R]{.course-title} [2023–24, 2024–25]{.course-period}
 
 Universitat de Barcelona (UB)
 
 [Postgraduate course on Data Analysis for Political Analysis and Public Management]{.course-meta}
+
+[Instructor · 4-hour session]{.course-role}
 :::
 
 ## Course Material Development
@@ -64,4 +83,6 @@ Universitat de Barcelona (UB)
 [Practical Exercises on Electoral Analysis Using R]{.course-title} [2024]{.course-period}
 
 Universitat Autònoma de Barcelona (UAB)
+
+[Author of the course materials]{.course-role}
 :::

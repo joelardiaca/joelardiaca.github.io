@@ -1,0 +1,14 @@
+---
+title: "CV"
+description: "Currículum de Joel Ardiaca, estadístic i doctorand en Ciència Política (metodologia d'enquestes, no-resposta, opinió pública)."
+---
+
+<p>
+  <a href="../files/CV_Joel_Ardiaca.pdf" target="_blank" rel="noopener noreferrer">Obre el CV en PDF</a>
+</p>
+
+<iframe
+  class="cv-embed"
+  src="../files/CV_Joel_Ardiaca.pdf"
+  title="Vista prèvia del CV en PDF">
+</iframe>

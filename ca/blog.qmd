@@ -1,0 +1,8 @@
+---
+title: "Blog"
+description: "Blog de Joel Ardiaca: llistes de lectures i notes sobre estadística, enquestes i ciència política."
+listing:
+  contents: "posts/*.qmd"
+  sort: "date desc"
+  type: default
+---

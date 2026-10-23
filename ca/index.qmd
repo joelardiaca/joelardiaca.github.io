@@ -1,0 +1,46 @@
+---
+title: "Joel Ardiaca"
+description: "Joel Ardiaca: estadístic al Centre d'Estudis d'Opinió i doctorand a la Universitat de Barcelona. Recerca sobre la no-resposta a les enquestes i l'opinió pública."
+image: ../images/Foto_corporativa_rodona.png
+about:
+  template: jolla
+  image: ../images/Foto_corporativa_rodona.png
+---
+
+*Doctorand en Ciència Política*
+
+*Estadístic al Centre d'Estudis d'Opinió*
+
+<div class="social-links">
+
+<a href="https://github.com/joelardiaca" target="_blank" rel="noopener noreferrer">
+  <img src="../images/github_logo.svg" alt="GitHub" class="icon-mono">
+</a>
+
+<a href="https://bsky.app/profile/joelardiaca.bsky.social" target="_blank" rel="noopener noreferrer">
+  <img src="../images/bluesky.svg" alt="Bluesky">
+</a>
+
+<a href="https://www.linkedin.com/in/joel-ardiaca-arnau-516791174/" target="_blank" rel="noopener noreferrer">
+  <img src="../images/linkedin_logo.svg" alt="LinkedIn">
+</a>
+
+<a href="mailto:joel.ardiaca.1999@gmail.com">
+  <img src="../images/email.svg" alt="Correu electrònic" class="icon-mono">
+</a>
+
+<a href="https://orcid.org/0009-0004-4937-8941" target="_blank" rel="noopener noreferrer">
+  <img src="../images/ORCID-iD_icon.svg" alt="ORCID">
+</a>
+
+<a href="https://scholar.google.com/citations?user=GXeei6sAAAAJ&hl=ca" target="_blank" rel="noopener noreferrer">
+  <img src="../images/google_scholar.svg" alt="Google Scholar">
+</a>
+
+</div>
+
+::: {.home-bio}
+
+Soc doctorand en Ciència Política a la Universitat de Barcelona, on faig la tesi sobre la no-resposta a les enquestes sota la direcció de Jordi Muñoz i Xavier Fernández-i-Marín. També treballo com a estadístic al Centre d'Estudis d'Opinió, on dissenyo el reclutament de panels probabilístics, desenvolupo dissenys adaptatius d'enquesta i pondero dades d'enquesta. Mantinc el paquet d'R [CEOdata](https://cran.r-project.org/package=CEOdata).
+
+:::

@@ -1,0 +1,88 @@
+---
+title: "Docència"
+description: "Cursos impartits per Joel Ardiaca: estadística bayesiana, modelització estadística i anàlisi de dades amb R a la UPC, la UB, la UOC i l'EAPC."
+---
+
+## Màster
+
+::: {.course-card}
+[Modelització Estadística Avançada]{.course-title} [2026–27]{.course-period}
+
+Universitat Politècnica de Catalunya (UPC)
+
+[Màster en Ciència de Dades]{.course-meta}
+
+[Coprofessor · meitat bayesiana de l'assignatura]{.course-role}
+
+[Detalls →](teaching/advanced-statistical-modelling.qmd){.btn .btn-sm .btn-outline-primary} [Pla docent (PDF)](../files/teaching/upc-advanced-statistical-modelling-syllabus-2026-27.pdf){.btn .btn-sm .btn-outline-secondary target="_blank"}
+:::
+
+## Grau
+
+::: {.course-card}
+[Mètodes Bayesians]{.course-title} [2026–27]{.course-period}
+
+Universitat de Barcelona – Universitat Politècnica de Catalunya (UB–UPC)
+
+[Grau interuniversitari en Estadística]{.course-meta}
+
+[Sessions pràctiques]{.course-role}
+
+[Detalls →](teaching/bayesian-methods.qmd){.btn .btn-sm .btn-outline-primary} [Pla docent (PDF)](../files/teaching/ub-upc-bayesian-methods-syllabus-2026-27.pdf){.btn .btn-sm .btn-outline-secondary target="_blank"}
+:::
+
+::: {.course-card}
+[Anàlisi i visualització de dades quantitatives]{.course-title} [2025–26]{.course-period}
+
+Universitat Oberta de Catalunya (UOC)
+
+[Graus de Relacions Internacionals, Sociologia i Ciència Política]{.course-meta}
+
+[Professor assistent, amb Sergi Ferrer]{.course-role}
+
+[Detalls →](teaching/quantitative-data-analysis.qmd){.btn .btn-sm .btn-outline-primary} [Pla docent (PDF)](../files/teaching/uoc-quantitative-data-analysis-syllabus-2025-26.pdf){.btn .btn-sm .btn-outline-secondary target="_blank"}
+:::
+
+## Cursos breus i conferències
+
+::: {.course-card}
+[Introducció a l'estadística amb R]{.course-title} [2026]{.course-period}
+
+Escola d'Administració Pública de Catalunya (EAPC)
+
+[Curs per a personal de l'Administració pública]{.course-meta}
+
+[Docent · curs de 16 hores]{.course-role}
+
+[Materials →](https://joelardiaca.github.io/estadistica-r-eapc-2026/){.btn .btn-sm .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+:::
+
+::: {.course-card}
+[Introducció a l'estadística amb Jamovi]{.course-title} [2025]{.course-period}
+
+Escola d'Administració Pública de Catalunya (EAPC)
+
+[Curs per a personal de l'Administració pública]{.course-meta}
+
+[Docent · curs de 16 hores]{.course-role}
+:::
+
+::: {.course-card}
+[Millorar el flux de treball i la gestió de dades amb R]{.course-title} [2023–24, 2024–25]{.course-period}
+
+Universitat de Barcelona (UB)
+
+[Postgrau en Anàlisi de Dades per a l'Anàlisi Política i la Gestió Pública]{.course-meta}
+
+[Docent · sessió de 4 hores]{.course-role}
+:::
+
+## Elaboració de materials docents
+
+::: {.course-card}
+[Exercicis pràctics d'anàlisi electoral amb R]{.course-title} [2024]{.course-period}
+
+Universitat Autònoma de Barcelona (UAB)
+
+[Autor dels materials del curs]{.course-role}
+:::

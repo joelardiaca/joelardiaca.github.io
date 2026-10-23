@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Research by Joel Ardiaca on survey methodology, nonresponse, panel recruitment and public opinion: publications and work in progress.">
 
 <title>Research – Joel Ardiaca</title>
 <style>
@@ -90,9 +91,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-website','listing-format','listing-engines','listing-language','listing-title','listing-pub-section','listing-pub-order','listing-pub-authors','listing-pub-year','listing-pub-venue','listing-path','listing-outputHref','listing-author','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-pub-doi',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-title','listing-pub-section','listing-pub-order','listing-pub-authors','listing-pub-year','listing-pub-venue','listing-pub-status','listing-pub-doi','listing-abstract',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-pub-section","listing-pub-order","listing-pub-authors","listing-pub-year","listing-pub-venue","listing-path","listing-outputHref","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-pub-doi"],
+      searchColumns: ["listing-title","listing-pub-section","listing-pub-order","listing-pub-authors","listing-pub-year","listing-pub-venue","listing-pub-status","listing-pub-doi","listing-abstract"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -118,9 +119,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-website','listing-format','listing-engines','listing-language','listing-title','listing-pub-section','listing-pub-order','listing-pub-authors','listing-path','listing-outputHref','listing-author','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-title','listing-pub-section','listing-pub-order','listing-pub-authors','listing-pub-status','listing-abstract',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-pub-section","listing-pub-order","listing-pub-authors","listing-path","listing-outputHref","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: ["listing-title","listing-pub-section","listing-pub-order","listing-pub-authors","listing-pub-status","listing-abstract"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -146,9 +147,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-pub-section','listing-pub-order','listing-pub-authors','listing-pub-year','listing-pub-venue',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-pub-section','listing-pub-order','listing-pub-authors','listing-pub-year','listing-pub-venue','listing-pub-status',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-pub-section","listing-pub-order","listing-pub-authors","listing-pub-year","listing-pub-venue"],
+      searchColumns: ["listing-title","listing-pub-section","listing-pub-order","listing-pub-authors","listing-pub-year","listing-pub-venue","listing-pub-status"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -167,6 +168,47 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <!-- GoatCounter visitor statistics: https://joelardiaca.goatcounter.com -->
 <script data-goatcounter="https://joelardiaca.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<!-- Google Search Console: paste the verification code and uncomment -->
+<!-- <meta name="google-site-verification" content="PASTE_CODE_HERE"> -->
+<!-- EN / CA toggle in the navbar, and Catalan navbar on pages under /ca/.
+     Every English page at /<path> has its Catalan version at /ca/<path>. -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const inCa = path => /^\/ca(\/|$)/.test(path);
+  const here = location.pathname;
+  const isCa = inCa(here);
+
+  const toggle = [...document.querySelectorAll("#quarto-header a.nav-link")]
+    .find(a => a.textContent.trim() === "EN / CA");
+  if (toggle) {
+    toggle.href = isCa ? (here.replace(/^\/ca/, "") || "/") : "/ca" + here;
+    toggle.setAttribute("aria-label", isCa ? "English" : "Català");
+    toggle.querySelector(".menu-text").innerHTML = isCa
+      ? '<span class="lang-other">EN</span> / <strong>CA</strong>'
+      : '<strong>EN</strong> / <span class="lang-other">CA</span>';
+  }
+  if (!isCa) return;
+
+  const labels = { Home: "Inici", Research: "Recerca", Teaching: "Docència" };
+  document.querySelectorAll("#quarto-header a.navbar-brand, #quarto-header a.nav-link").forEach(a => {
+    if (a === toggle) return;
+    const url = new URL(a.href, location.href);
+    if (url.origin === location.origin && !inCa(url.pathname)) {
+      a.href = "/ca" + url.pathname;
+    }
+    const text = a.querySelector(".menu-text");
+    if (text && labels[text.textContent.trim()]) {
+      text.textContent = labels[text.textContent.trim()];
+    }
+  });
+  document.querySelectorAll(".nav-footer em").forEach(em => {
+    em.innerHTML = em.innerHTML.replace("Built with", "Fet amb");
+  });
+});
+</script>
+<link rel="alternate" hreflang="en" href="https://joelardiaca.github.io/research.html">
+<link rel="alternate" hreflang="ca" href="https://joelardiaca.github.io/ca/research.html">
+<link rel="alternate" hreflang="x-default" href="https://joelardiaca.github.io/research.html">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -200,11 +242,13 @@ window.Quarto = {
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Research – Joel Ardiaca">
+<meta property="og:description" content="Research by Joel Ardiaca on survey methodology, nonresponse, panel recruitment and public opinion: publications and work in progress.">
 <meta property="og:image" content="https://joelardiaca.github.io/images/Foto_corporativa_rodona.png">
 <meta property="og:site_name" content="Joel Ardiaca">
 <meta property="og:image:height" content="932">
 <meta property="og:image:width" content="932">
 <meta name="twitter:title" content="Research – Joel Ardiaca">
+<meta name="twitter:description" content="Research by Joel Ardiaca on survey methodology, nonresponse, panel recruitment and public opinion: publications and work in progress.">
 <meta name="twitter:image" content="https://joelardiaca.github.io/images/Foto_corporativa_rodona.png">
 <meta name="twitter:image-height" content="932">
 <meta name="twitter:image-width" content="932">
@@ -427,6 +471,10 @@ window.Quarto = {
 </i> 
 <span class="menu-text"></span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./ca/index.html"> 
+<span class="menu-text">EN / CA</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -449,6 +497,11 @@ window.Quarto = {
 <h1 class="title">Research</h1>
 </div>
 
+<div>
+  <div class="description">
+    Research by Joel Ardiaca on survey methodology, nonresponse, panel recruitment and public opinion: publications and work in progress.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -463,20 +516,36 @@ window.Quarto = {
 </header>
 
 
-<!-- Citations live in each publications/*.qmd front matter (or publications/no-page.yml). -->
+<!-- Items live in publications/publications.yml. -->
 <section id="peer-reviewed" class="level2">
 <h2 class="anchored" data-anchor-id="peer-reviewed">Peer-Reviewed</h2>
 <div id="listing-pubs-peer-reviewed" class="quarto-listing quarto-listing-container-custom">
 <ol class="pub-list">
-<li data-index="0" data-listing-file-modified-sort="1791365102180" data-listing-reading-time-sort="1" data-listing-word-count-sort="177">
-Guinjoan, M., Rodon, T., Ardiaca, J. (2026). <a href="./publications/public-support-for-climate-policies.html">Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides</a>. <em>West European Politics</em>. DOI: <a href="https://doi.org/10.1080/01402382.2026.2701769">10.1080/01402382.2026.2701769</a>.
+
+<li class="pub-card" data-index="0">
+<div class="pub-head"><span class="pub-title">Public Support for Climate Policies: Costs, Redistribution, and Ideological Divides</span> <span class="pub-status pub-status-published">Published</span></div>
+<div class="pub-authors">Guinjoan, M., Rodon, T., <strong>Ardiaca, J.</strong></div>
+<div class="pub-venue"><em>West European Politics</em> · 2026</div>
+<details class="pub-abstract"><summary>Abstract</summary><p>Securing public support for climate policies remains a major challenge. Citizens’ perceptions of the costs, benefits, and distributive consequences of these policies are key factors shaping their attitudes, yet how these dimensions interact remains insufficiently understood. This question is addressed through two experimental studies in Spain. Study 1 embeds a vignette experiment in two surveys to analyse how exposure to the costs or benefits of ten climate policies affects support. Cost framing significantly reduces support, whereas benefit framing has only a modest positive effect. Study 2 implements a conjoint experiment to examine how costs, benefits, and redistributive implications jointly influence preferences for climate policy packages. Results confirm previous evidence regarding costs and benefits and highlight the central role of redistribution: citizens strongly favour policies improving the situation of the poorest, while ideological divides reveal that left-wing voters are more supportive and sensitive to redistributive cues.</p></details>
+<div class="pub-links"><a class="btn btn-sm btn-outline-primary" href="https://doi.org/10.1080/01402382.2026.2701769" target="_blank" rel="noopener noreferrer">DOI</a> </div>
 </li>
-<li data-index="1" data-listing-file-modified-sort="1791365103250" data-listing-reading-time-sort="1" data-listing-word-count-sort="169">
-Backström, K., Lundmark, S., Vento, I., Tormos, R., Cassel, F., Sirén, R., Backström, J., Ardiaca, J., Strandberg, K., Muñoz, J., Grönlund, K. (forthcoming). <a href="./publications/targeting_framing_recruitment.html">The Effect of Targeting and Framing on Panel Recruitment: A Comparison Across Three Countries and Four Panels</a>. Accepted for publication at <em>Field Methods</em>.
+
+<li class="pub-card" data-index="1">
+<div class="pub-head"><span class="pub-title">The Effect of Targeting and Framing on Panel Recruitment: A Comparison Across Three Countries and Four Panels</span> <span class="pub-status pub-status-accepted">Accepted</span></div>
+<div class="pub-authors">Backström, K., Lundmark, S., Vento, I., Tormos, R., Cassel, F., Sirén, R., Backström, J., <strong>Ardiaca, J.</strong>, Strandberg, K., Muñoz, J., Grönlund, K.</div>
+<div class="pub-venue"><em>Field Methods</em> · forthcoming</div>
+<details class="pub-abstract"><summary>Abstract</summary><p>Recruiting participants to probability-based online panels is increasingly difficult. Drawing on social exchange, leverage-salience, and prospect theory, four large-scale field experiments in Finland, Sweden, and Spain (2022–2023) were designed to assess whether targeted appeals and framing strategies could improve cooperation. Contrary to expectations, neither targeting nor framing consistently improved recruitment rates, reduced nonresponse bias, or lowered administration costs. In one case, territorial targeting with a loss frame in Catalonia produced higher recruitment but at the expense of representativeness. These findings establish boundary conditions for established theories. Whereas targeting and framing can matter in survey invitations, they have limited impact on panel recruitment, where leverage is low and message salience is weak. Our results contribute to survey methodology by showing that small textual interventions are insufficient to make a difference for panel recruitment and point toward the need for stronger, more salient, and context-sensitive designs to improve online probability panel recruitment.</p></details>
+
 </li>
-<li data-index="2" data-listing-file-modified-sort="1791365104384" data-listing-reading-time-sort="1" data-listing-word-count-sort="155">
-Tormos, R., Galais, C., Ardiaca, J. (forthcoming). <a href="./publications/bridging-the-age-gap.html">Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest</a>. Conditionally accepted at <em>Political Science Research and Methods</em>.
+
+<li class="pub-card" data-index="2">
+<div class="pub-head"><span class="pub-title">Bridging the Age Gap: The Impact of Age-Specific Priming on Political Interest</span> <span class="pub-status pub-status-conditionally-accepted">Conditionally accepted</span></div>
+<div class="pub-authors">Tormos, R., Galais, C., <strong>Ardiaca, J.</strong></div>
+<div class="pub-venue"><em>Political Science Research and Methods</em> · forthcoming</div>
+<details class="pub-abstract"><summary>Abstract</summary><p>This study examines the age gap in political interest, exploring the possibility that the observed differences between age groups arise from the broad, unspecified nature of survey questions that refer generically to "politics." A randomized survey experiment asked about political interest in general (control) or prompted individuals with youth-centric issues in Spain (housing, labour precarity), traditional topics (elections, parties), and contemporary issues (climate change, gender equality). Results show youth-centric topics significantly reduce the age gap, while traditional issues widen it. Contemporary issues had little effect. These findings suggest that standard survey questions used to measure political interest may inadvertently overstate the extent of youth disengagement. While not the sole explanation, this measurement effect substantially contributes to the age gap and highlights the need to align survey instruments—and broader political discourse—with issues more salient to younger audiences.</p></details>
+
 </li>
+
 </ol>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
@@ -484,18 +553,33 @@ Tormos, R., Galais, C., Ardiaca, J. (forthcoming). <a href="./publications/bridg
 <h3 class="anchored" data-anchor-id="work-in-progress">Work in Progress</h3>
 <div id="listing-pubs-work-in-progress" class="quarto-listing quarto-listing-container-custom">
 <ul class="pub-list">
-<li data-index="0" data-listing-file-modified-sort="1791365105465" data-listing-reading-time-sort="1" data-listing-word-count-sort="110">
-Ardiaca, J., Muñoz, J., Tormos, R. <a href="./publications/improving-representativeness-recruitment-ASD.html">Improving Representativeness in Probability-Based Panel Recruitment through Adaptive Survey Design: Evidence from the Catalan Citizen Panel</a>.
+
+<li class="pub-card" data-index="0">
+<div class="pub-head"><span class="pub-title">Improving Representativeness in Probability-Based Panel Recruitment through Adaptive Survey Design: Evidence from the Catalan Citizen Panel</span> <span class="pub-status pub-status-working-paper">Working paper</span></div>
+<div class="pub-authors"><strong>Ardiaca, J.</strong>, Muñoz, J., Tormos, R.</div>
+
+<details class="pub-abstract"><summary>Abstract</summary><p>This paper evaluates the application of Adaptive Survey Design (ASD) to improve representativeness during the recruitment phase of the Catalan Citizen Panel, a probability-based push-to-web+paper panel in Catalonia. Using randomized experiments and predictive modeling on over 120,000 sampled individuals across six waves, we estimate treatment-specific response propensities and allocate recruitment efforts accordingly. Our optimization framework aims to maximize representativeness, under realistic budget constraints. Simulations suggest that ASD-based treatment assignment improves representativity compared to random or uniform allocation, with minimal impact on overall response rates. The findings offer a practical path for implementing data-driven recruitment strategies in public opinion research.</p></details>
+
 </li>
-<li data-index="1">
-Guinjoan, M., Ardiaca, J., Falcó, A., Muñoz, J., Rodon, T., Romanin, E. Attribution is not enough: Natural Disasters, Climate Attitudes and Policy Preferences.
+
+<li class="pub-card" data-index="1">
+<div class="pub-head"><span class="pub-title">Attribution is not enough: Natural Disasters, Climate Attitudes and Policy Preferences</span> <span class="pub-status pub-status-working-paper">Working paper</span></div>
+<div class="pub-authors">Guinjoan, M., <strong>Ardiaca, J.</strong>, Falcó, A., Muñoz, J., Rodon, T., Romanin, E.</div>
+
 </li>
-<li data-index="2">
-Ardiaca, J. Nonresponse bias in conspiracy beliefs.
+
+<li class="pub-card" data-index="2">
+<div class="pub-head"><span class="pub-title">Nonresponse bias in conspiracy beliefs</span> <span class="pub-status pub-status-working-paper">Working paper</span></div>
+<div class="pub-authors"><strong>Ardiaca, J.</strong></div>
+
 </li>
-<li data-index="3">
-Ardiaca, J., Müller, K. Political Drivers of Survey Nonresponse: The Role of Attitudes and Local Political Context.
+
+<li class="pub-card" data-index="3">
+<div class="pub-head"><span class="pub-title">Political Drivers of Survey Nonresponse: The Role of Attitudes and Local Political Context</span> <span class="pub-status pub-status-working-paper">Working paper</span></div>
+<div class="pub-authors"><strong>Ardiaca, J.</strong>, Müller, K.</div>
+
 </li>
+
 </ul>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
@@ -505,11 +589,24 @@ Ardiaca, J., Müller, K. Political Drivers of Survey Nonresponse: The Role of At
 <h2 class="anchored" data-anchor-id="other-publications">Other Publications</h2>
 <div id="listing-pubs-other" class="quarto-listing quarto-listing-container-custom">
 <ol class="pub-list">
-<li data-index="0">
-Muñoz, J. &amp; Ardiaca, J. (2025). El comportamiento político y electoral en España. In Reniu, J.M. (Ed.) <em>Manual del Sistema Político Español</em> (pp.&nbsp;395–422). Atelier.
+
+<li class="pub-card" data-index="0">
+<div class="pub-head"><span class="pub-title">El comportamiento político y electoral en España</span> <span class="pub-status pub-status-published">Published</span></div>
+<div class="pub-authors">Muñoz, J. &amp; <strong>Ardiaca, J.</strong></div>
+<div class="pub-venue">In Reniu, J.M. (Ed.) <em>Manual del Sistema Político Español</em> (pp. 395–422). Atelier · 2025</div>
+
 </li>
+
 </ol>
 <div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="software" class="level2">
+<h2 class="anchored" data-anchor-id="software">Software</h2>
+<div class="course-card">
+<p><span class="course-title">CEOdata</span> <span class="course-period">R package</span></p>
+<p>Easy and convenient access to the survey microdata of the Centre d’Estudis d’Opinió (CEO), the Catalan public opinion institute. I am the maintainer.</p>
+<p><a href="https://cran.r-project.org/package=CEOdata" class="btn btn-sm btn-outline-primary" target="_blank" rel="noopener noreferrer">CRAN</a></p>
 </div>
 
 

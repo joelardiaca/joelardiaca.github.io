@@ -1,0 +1,29 @@
+---
+title: "Anàlisi i visualització de dades quantitatives"
+subtitle: "Graus de Relacions Internacionals, Sociologia i Ciència Política · Universitat Oberta de Catalunya (UOC) · 2025–26"
+description: "Anàlisi i visualització de dades quantitatives (UOC): una introducció pràctica a l'anàlisi de dades amb R. Joel Ardiaca hi va ser professor assistent, amb Sergi Ferrer."
+---
+
+[Professor assistent, amb Sergi Ferrer]{.course-role}
+
+## El meu paper
+
+Vaig ser **professor assistent** d'aquesta assignatura en línia, treballant amb Sergi Ferrer.
+
+## Sobre l'assignatura
+
+Assignatura de tercer curs compartida pels graus de Relacions Internacionals, Sociologia i Ciència Política de la UOC. 6 ECTS, en línia i en català, de febrer a juliol de 2026.
+
+És una introducció molt pràctica a l'anàlisi de dades amb R i RStudio: no cal cap coneixement previ i hi ha poques equacions. L'alumnat aprèn a explorar, transformar i visualitzar qualsevol base de dades que trobi a la xarxa i, després, a resumir variables i les relacions entre elles.
+
+1. Introducció: per què l'anàlisi quantitativa, iniciació a RStudio, l'estructura de dades d'R, treballar amb Quarto
+2. Què és una variable? Explorar, transformar i visualitzar dades
+3. Com podem resumir una variable? Representacions gràfiques i mesures univariants
+4. Anàlisi inferencial amb una variable categòrica
+5. Anàlisi inferencial amb dues variables numèriques
+
+## Pla docent
+
+[Pla docent (PDF)](../../files/teaching/uoc-quantitative-data-analysis-syllabus-2025-26.pdf){.btn .btn-sm .btn-outline-primary target="_blank"}
+
+[← Tota la docència](../teaching.qmd)

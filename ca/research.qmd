@@ -1,0 +1,62 @@
+---
+title: "Recerca"
+description: "Recerca de Joel Ardiaca sobre metodologia d'enquestes, no-resposta, reclutament de panels i opinió pública: publicacions i treballs en curs."
+listing:
+  - id: pubs-peer-reviewed
+    contents: &pubs
+      - ../publications/publications.yml
+    include:
+      pub-section: peer-reviewed
+    sort: pub-order
+    type: custom
+    template: ../_publications.ejs
+    template-params:
+      numbered: true
+      lang: ca
+  - id: pubs-work-in-progress
+    contents: *pubs
+    include:
+      pub-section: work-in-progress
+    sort: pub-order
+    type: custom
+    template: ../_publications.ejs
+    template-params:
+      lang: ca
+  - id: pubs-other
+    contents: *pubs
+    include:
+      pub-section: other
+    sort: pub-order
+    type: custom
+    template: ../_publications.ejs
+    template-params:
+      numbered: true
+      lang: ca
+---
+
+<!-- Items live in publications/publications.yml (shared with the English page). -->
+
+## Articles revisats per parells
+
+::: {#pubs-peer-reviewed}
+:::
+
+### Treballs en curs
+
+::: {#pubs-work-in-progress}
+:::
+
+## Altres publicacions
+
+::: {#pubs-other}
+:::
+
+## Programari
+
+::: {.course-card}
+[CEOdata]{.course-title} [Paquet d'R]{.course-period}
+
+Accés fàcil a les microdades de les enquestes del Centre d'Estudis d'Opinió (CEO), l'institut d'opinió pública de Catalunya. En soc el mantenidor.
+
+[CRAN](https://cran.r-project.org/package=CEOdata){.btn .btn-sm .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+:::

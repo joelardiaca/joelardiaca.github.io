@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Courses taught by Joel Ardiaca: Bayesian statistics, statistical modelling and data analysis with R at UPC, UB, UOC and the EAPC.">
 
 <title>Teaching – Joel Ardiaca</title>
 <style>
@@ -80,15 +81,58 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <!-- GoatCounter visitor statistics: https://joelardiaca.goatcounter.com -->
 <script data-goatcounter="https://joelardiaca.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<!-- Google Search Console: paste the verification code and uncomment -->
+<!-- <meta name="google-site-verification" content="PASTE_CODE_HERE"> -->
+<!-- EN / CA toggle in the navbar, and Catalan navbar on pages under /ca/.
+     Every English page at /<path> has its Catalan version at /ca/<path>. -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const inCa = path => /^\/ca(\/|$)/.test(path);
+  const here = location.pathname;
+  const isCa = inCa(here);
+
+  const toggle = [...document.querySelectorAll("#quarto-header a.nav-link")]
+    .find(a => a.textContent.trim() === "EN / CA");
+  if (toggle) {
+    toggle.href = isCa ? (here.replace(/^\/ca/, "") || "/") : "/ca" + here;
+    toggle.setAttribute("aria-label", isCa ? "English" : "Català");
+    toggle.querySelector(".menu-text").innerHTML = isCa
+      ? '<span class="lang-other">EN</span> / <strong>CA</strong>'
+      : '<strong>EN</strong> / <span class="lang-other">CA</span>';
+  }
+  if (!isCa) return;
+
+  const labels = { Home: "Inici", Research: "Recerca", Teaching: "Docència" };
+  document.querySelectorAll("#quarto-header a.navbar-brand, #quarto-header a.nav-link").forEach(a => {
+    if (a === toggle) return;
+    const url = new URL(a.href, location.href);
+    if (url.origin === location.origin && !inCa(url.pathname)) {
+      a.href = "/ca" + url.pathname;
+    }
+    const text = a.querySelector(".menu-text");
+    if (text && labels[text.textContent.trim()]) {
+      text.textContent = labels[text.textContent.trim()];
+    }
+  });
+  document.querySelectorAll(".nav-footer em").forEach(em => {
+    em.innerHTML = em.innerHTML.replace("Built with", "Fet amb");
+  });
+});
+</script>
+<link rel="alternate" hreflang="en" href="https://joelardiaca.github.io/teaching.html">
+<link rel="alternate" hreflang="ca" href="https://joelardiaca.github.io/ca/teaching.html">
+<link rel="alternate" hreflang="x-default" href="https://joelardiaca.github.io/teaching.html">
 
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Teaching – Joel Ardiaca">
+<meta property="og:description" content="Courses taught by Joel Ardiaca: Bayesian statistics, statistical modelling and data analysis with R at UPC, UB, UOC and the EAPC.">
 <meta property="og:image" content="https://joelardiaca.github.io/images/Foto_corporativa_rodona.png">
 <meta property="og:site_name" content="Joel Ardiaca">
 <meta property="og:image:height" content="932">
 <meta property="og:image:width" content="932">
 <meta name="twitter:title" content="Teaching – Joel Ardiaca">
+<meta name="twitter:description" content="Courses taught by Joel Ardiaca: Bayesian statistics, statistical modelling and data analysis with R at UPC, UB, UOC and the EAPC.">
 <meta name="twitter:image" content="https://joelardiaca.github.io/images/Foto_corporativa_rodona.png">
 <meta name="twitter:image-height" content="932">
 <meta name="twitter:image-width" content="932">
@@ -311,6 +355,10 @@ ul.task-list li input[type="checkbox"] {
 </i> 
 <span class="menu-text"></span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./ca/index.html"> 
+<span class="menu-text">EN / CA</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -333,6 +381,11 @@ ul.task-list li input[type="checkbox"] {
 <h1 class="title">Teaching</h1>
 </div>
 
+<div>
+  <div class="description">
+    Courses taught by Joel Ardiaca: Bayesian statistics, statistical modelling and data analysis with R at UPC, UB, UOC and the EAPC.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -350,41 +403,50 @@ ul.task-list li input[type="checkbox"] {
 <section id="graduate" class="level2">
 <h2 class="anchored" data-anchor-id="graduate">Graduate</h2>
 <div class="course-card">
-<p><span class="course-title">Advanced Statistical Modeling</span> <span class="course-period">2026–27</span></p>
+<p><span class="course-title">Advanced Statistical Modelling</span> <span class="course-period">2026–27</span></p>
 <p>Universitat Politècnica de Catalunya (UPC)</p>
 <p><span class="course-meta">MA in Data Science</span></p>
+<p><span class="course-role">Co-instructor · Bayesian half of the course</span></p>
+<p><a href="./teaching/advanced-statistical-modelling.html" class="btn btn-sm btn-outline-primary">Details →</a> <a href="files/teaching/upc-advanced-statistical-modelling-syllabus-2026-27.pdf" class="btn btn-sm btn-outline-secondary" target="_blank">Syllabus (PDF)</a></p>
 </div>
 </section>
 <section id="undergraduate" class="level2">
 <h2 class="anchored" data-anchor-id="undergraduate">Undergraduate</h2>
 <div class="course-card">
-<p><span class="course-title">Bayesian Modeling</span> <span class="course-period">2026–27</span></p>
-<p>Universitat Politècnica de Catalunya (UPC)</p>
-<p><span class="course-meta">BA in Statistics</span></p>
+<p><span class="course-title">Bayesian Methods</span> <span class="course-period">2026–27</span></p>
+<p>Universitat de Barcelona – Universitat Politècnica de Catalunya (UB–UPC)</p>
+<p><span class="course-meta">BA in Statistics (interuniversity)</span></p>
+<p><span class="course-role">Practical sessions</span></p>
+<p><a href="./teaching/bayesian-methods.html" class="btn btn-sm btn-outline-primary">Details →</a> <a href="files/teaching/ub-upc-bayesian-methods-syllabus-2026-27.pdf" class="btn btn-sm btn-outline-secondary" target="_blank">Syllabus (PDF)</a></p>
 </div>
 <div class="course-card">
 <p><span class="course-title">Analysis and Visualization of Quantitative Data</span> <span class="course-period">2025–26</span></p>
 <p>Universitat Oberta de Catalunya (UOC)</p>
-<p><span class="course-meta">BA in International Relations, Sociology and Political Science · Teaching assistant, with Sergi Ferrer</span></p>
+<p><span class="course-meta">BA in International Relations, Sociology and Political Science</span></p>
+<p><span class="course-role">Teaching assistant, with Sergi Ferrer</span></p>
+<p><a href="./teaching/quantitative-data-analysis.html" class="btn btn-sm btn-outline-primary">Details →</a> <a href="files/teaching/uoc-quantitative-data-analysis-syllabus-2025-26.pdf" class="btn btn-sm btn-outline-secondary" target="_blank">Syllabus (PDF)</a></p>
 </div>
 </section>
 <section id="short-courses-and-lectures" class="level2">
 <h2 class="anchored" data-anchor-id="short-courses-and-lectures">Short Courses and Lectures</h2>
 <div class="course-card">
-<p><span class="course-title">Basic Statistics with R (16h)</span> <span class="course-period">2026</span></p>
+<p><span class="course-title">Basic Statistics with R</span> <span class="course-period">2026</span></p>
 <p>Escola d’Administració Pública de Catalunya (EAPC)</p>
 <p><span class="course-meta">Course for public servants · «Introducció a l’estadística amb R», in Catalan</span></p>
+<p><span class="course-role">Instructor · 16-hour course</span></p>
 <p><a href="https://joelardiaca.github.io/estadistica-r-eapc-2026/" class="btn btn-sm btn-outline-primary" target="_blank" rel="noopener noreferrer">Materials →</a></p>
 </div>
 <div class="course-card">
-<p><span class="course-title">Introduction to Statistics with Jamovi (16h)</span> <span class="course-period">2025</span></p>
+<p><span class="course-title">Introduction to Statistics with Jamovi</span> <span class="course-period">2025</span></p>
 <p>Escola d’Administració Pública de Catalunya (EAPC)</p>
 <p><span class="course-meta">Course for public servants</span></p>
+<p><span class="course-role">Instructor · 16-hour course</span></p>
 </div>
 <div class="course-card">
-<p><span class="course-title">Improving Workflow and Data Management with R (4h)</span> <span class="course-period">2023–24, 2024–25</span></p>
+<p><span class="course-title">Improving Workflow and Data Management with R</span> <span class="course-period">2023–24, 2024–25</span></p>
 <p>Universitat de Barcelona (UB)</p>
 <p><span class="course-meta">Postgraduate course on Data Analysis for Political Analysis and Public Management</span></p>
+<p><span class="course-role">Instructor · 4-hour session</span></p>
 </div>
 </section>
 <section id="course-material-development" class="level2">
@@ -392,6 +454,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="course-card">
 <p><span class="course-title">Practical Exercises on Electoral Analysis Using R</span> <span class="course-period">2024</span></p>
 <p>Universitat Autònoma de Barcelona (UAB)</p>
+<p><span class="course-role">Author of the course materials</span></p>
 </div>
 
 

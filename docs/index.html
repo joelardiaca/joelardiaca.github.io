@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Joel Ardiaca: statistician at the Centre d’Estudis d’Opinió and PhD candidate at the Universitat de Barcelona, researching survey nonresponse and public opinion.">
 
 <title>Joel Ardiaca</title>
 <style>
@@ -79,17 +80,82 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <!-- GoatCounter visitor statistics: https://joelardiaca.goatcounter.com -->
 <script data-goatcounter="https://joelardiaca.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<!-- Google Search Console: paste the verification code and uncomment -->
+<!-- <meta name="google-site-verification" content="PASTE_CODE_HERE"> -->
+<!-- EN / CA toggle in the navbar, and Catalan navbar on pages under /ca/.
+     Every English page at /<path> has its Catalan version at /ca/<path>. -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const inCa = path => /^\/ca(\/|$)/.test(path);
+  const here = location.pathname;
+  const isCa = inCa(here);
+
+  const toggle = [...document.querySelectorAll("#quarto-header a.nav-link")]
+    .find(a => a.textContent.trim() === "EN / CA");
+  if (toggle) {
+    toggle.href = isCa ? (here.replace(/^\/ca/, "") || "/") : "/ca" + here;
+    toggle.setAttribute("aria-label", isCa ? "English" : "Català");
+    toggle.querySelector(".menu-text").innerHTML = isCa
+      ? '<span class="lang-other">EN</span> / <strong>CA</strong>'
+      : '<strong>EN</strong> / <span class="lang-other">CA</span>';
+  }
+  if (!isCa) return;
+
+  const labels = { Home: "Inici", Research: "Recerca", Teaching: "Docència" };
+  document.querySelectorAll("#quarto-header a.navbar-brand, #quarto-header a.nav-link").forEach(a => {
+    if (a === toggle) return;
+    const url = new URL(a.href, location.href);
+    if (url.origin === location.origin && !inCa(url.pathname)) {
+      a.href = "/ca" + url.pathname;
+    }
+    const text = a.querySelector(".menu-text");
+    if (text && labels[text.textContent.trim()]) {
+      text.textContent = labels[text.textContent.trim()];
+    }
+  });
+  document.querySelectorAll(".nav-footer em").forEach(em => {
+    em.innerHTML = em.innerHTML.replace("Built with", "Fet amb");
+  });
+});
+</script>
+<!-- Structured data for Google: who this site is about (home page only) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Joel Ardiaca",
+  "alternateName": "Joel Ardiaca Arnau",
+  "url": "https://joelardiaca.github.io/",
+  "image": "https://joelardiaca.github.io/images/Foto_corporativa_rodona.png",
+  "jobTitle": "Statistician and PhD candidate in Political Science",
+  "affiliation": [
+    {"@type": "Organization", "name": "Centre d'Estudis d'Opinió"},
+    {"@type": "CollegeOrUniversity", "name": "Universitat de Barcelona"}
+  ],
+  "knowsAbout": ["Survey methodology", "Survey nonresponse", "Public opinion", "Statistics", "R"],
+  "sameAs": [
+    "https://orcid.org/0009-0004-4937-8941",
+    "https://scholar.google.com/citations?user=GXeei6sAAAAJ",
+    "https://github.com/joelardiaca",
+    "https://bsky.app/profile/joelardiaca.bsky.social",
+    "https://www.linkedin.com/in/joel-ardiaca-arnau-516791174/"
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://joelardiaca.github.io/">
+<link rel="alternate" hreflang="ca" href="https://joelardiaca.github.io/ca/">
+<link rel="alternate" hreflang="x-default" href="https://joelardiaca.github.io/">
 
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Joel Ardiaca">
-<meta property="og:description" content="Personal website of Joel Ardiaca: research on survey methodology, nonresponse, and public opinion.">
+<meta property="og:description" content="Joel Ardiaca: statistician at the Centre d’Estudis d’Opinió and PhD candidate at the Universitat de Barcelona, researching survey nonresponse and public opinion.">
 <meta property="og:image" content="https://joelardiaca.github.io/images/Foto_corporativa_rodona.png">
 <meta property="og:site_name" content="Joel Ardiaca">
 <meta property="og:image:height" content="932">
 <meta property="og:image:width" content="932">
 <meta name="twitter:title" content="Joel Ardiaca">
-<meta name="twitter:description" content="Personal website of Joel Ardiaca: research on survey methodology, nonresponse, and public opinion.">
+<meta name="twitter:description" content="Joel Ardiaca: statistician at the Centre d’Estudis d’Opinió and PhD candidate at the Universitat de Barcelona, researching survey nonresponse and public opinion.">
 <meta name="twitter:image" content="https://joelardiaca.github.io/images/Foto_corporativa_rodona.png">
 <meta name="twitter:image-height" content="932">
 <meta name="twitter:image-width" content="932">
@@ -312,6 +378,10 @@ ul.task-list li input[type="checkbox"] {
 </i> 
 <span class="menu-text"></span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./ca/index.html"> 
+<span class="menu-text">EN / CA</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -332,6 +402,11 @@ ul.task-list li input[type="checkbox"] {
  <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Joel Ardiaca</h1>
+</div>
+<div>
+  <div class="description">
+    Joel Ardiaca: statistician at the Centre d’Estudis d’Opinió and PhD candidate at the Universitat de Barcelona, researching survey nonresponse and public opinion.
+  </div>
 </div>
 <div class="quarto-title-meta">
   </div>

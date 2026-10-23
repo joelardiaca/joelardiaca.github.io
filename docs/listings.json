@@ -1,5 +1,16 @@
 [
   {
+    "listing": "/research.html",
+    "items": []
+  },
+  {
+    "listing": "/ca/blog.html",
+    "items": [
+      "/ca/posts/20251231_2025_reading_list.html",
+      "/ca/posts/20241231_2024_reading_list.html"
+    ]
+  },
+  {
     "listing": "/blog.html",
     "items": [
       "/posts/20251231_2025_reading_list.html",
@@ -7,12 +18,7 @@
     ]
   },
   {
-    "listing": "/research.html",
-    "items": [
-      "/publications/public-support-for-climate-policies.html",
-      "/publications/targeting_framing_recruitment.html",
-      "/publications/bridging-the-age-gap.html",
-      "/publications/improving-representativeness-recruitment-ASD.html"
-    ]
+    "listing": "/ca/research.html",
+    "items": []
   }
 ]

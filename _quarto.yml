@@ -34,6 +34,9 @@ website:
       - icon: envelope
         href: mailto:joel.ardiaca.1999@gmail.com
         aria-label: Email
+      # Found by its text and rewritten by _language.html to point at this page in the other language
+      - text: "EN / CA"
+        href: ca/index.qmd
 
 format:
   html:
@@ -41,4 +44,8 @@ format:
       light: [cosmo, theme.scss]
       dark: [darkly, theme.scss, theme-dark.scss]
     css: styles.css
-    include-in-header: analytics.html
+    include-in-header:
+      - analytics.html
+      - _language.html
+    filters:
+      - hreflang.lua

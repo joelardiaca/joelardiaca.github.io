@@ -31,6 +31,23 @@ body.quarto-dark .icon-mono {
   margin: 2rem auto 0;
 }
 
+/* Page descriptions are for search engines only, not shown under the title */
+#title-block-header .description {
+  display: none;
+}
+
+/* Navbar EN / CA toggle: the language you are not on is dimmed */
+.lang-other {
+  opacity: 0.65;
+}
+
+/* CV: embedded PDF */
+.cv-embed {
+  width: 100%;
+  height: 900px;
+  border: 1px solid var(--bs-border-color);
+}
+
 /* Teaching: course cards */
 .course-card {
   border: 1px solid var(--bs-border-color);
@@ -68,4 +85,118 @@ body.quarto-dark .icon-mono {
 
 .course-card .btn {
   margin-top: 0.5rem;
+}
+
+/* Teaching: what my role was on each course */
+.course-role {
+  display: inline-block;
+  font-size: 0.85em;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(var(--bs-primary-rgb), 0.1);
+  color: var(--bs-primary);
+}
+
+body.quarto-dark .course-role {
+  background: rgba(232, 144, 159, 0.15);
+  color: #e8909f;
+}
+
+/* Research: publication cards (rendered by _publications.ejs) */
+.pub-list {
+  padding-left: 1.5rem;
+}
+
+ul.pub-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.pub-card {
+  border: 1px solid var(--bs-border-color);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.pub-card::marker {
+  color: var(--bs-secondary-color);
+}
+
+.pub-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.pub-title {
+  font-weight: 600;
+}
+
+.pub-status {
+  flex-shrink: 0;
+  font-size: 0.75em;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--bs-border-color);
+  color: var(--bs-secondary-color);
+  white-space: nowrap;
+}
+
+.pub-status-published {
+  border-color: #2e7d32;
+  color: #2e7d32;
+}
+
+.pub-status-accepted,
+.pub-status-conditionally-accepted {
+  border-color: #b26a00;
+  color: #b26a00;
+}
+
+body.quarto-dark .pub-status-published {
+  border-color: #81c784;
+  color: #81c784;
+}
+
+body.quarto-dark .pub-status-accepted,
+body.quarto-dark .pub-status-conditionally-accepted {
+  border-color: #ffb74d;
+  color: #ffb74d;
+}
+
+.pub-authors,
+.pub-venue {
+  margin-top: 0.25rem;
+}
+
+.pub-venue {
+  color: var(--bs-secondary-color);
+}
+
+.pub-abstract {
+  margin-top: 0.5rem;
+}
+
+.pub-abstract summary {
+  cursor: pointer;
+  color: var(--bs-link-color);
+  font-size: 0.9em;
+}
+
+.pub-abstract p {
+  margin: 0.5rem 0 0;
+  font-size: 0.95em;
+}
+
+.pub-links .btn {
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 576px) {
+  .pub-head {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
 }
